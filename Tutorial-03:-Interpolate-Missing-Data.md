@@ -33,7 +33,7 @@ One work-around for this problem can ve inserting the approximate point manually
 
 ##### Step 6
 Lets proceed with *Well\_3*. This timeseries has 5 patches of missing data. First 3 patches do not cause any problem (even linear interpolation can be applied there), but the last 2 - do. Lets try to apply interpolation *method* "cubic". This does not look good: number of peafs is not correct (screenshot below). Lets apply the same technik, described in **step 5**: set manually some points. Open data-file in Excel and manually set following following cells for column "Well\_3":
-- A=257, value=1.01 (where A=257 is the row where first column A has value of 257)
+- A=257, value=1.01 (A=257 is the row where first column A has value of 257)
 - A=227, value=0.47
 - A=302, value=0.56
 - A=557, value=1.2
