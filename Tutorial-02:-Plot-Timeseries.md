@@ -51,4 +51,4 @@ This plotting window has many features available with right-mouse-click. Additio
 
 
 
-[tutorial01]: <https://github.com/cdd1969/pygwa/tree/tutorials/01_Read_Excel_File/01_Read_Excel_File.md>
+[tutorial01]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-01:-Read-Excel-File>
