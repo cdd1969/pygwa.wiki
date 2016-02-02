@@ -52,4 +52,4 @@ You may want to examine the output of interpolation in another way. Add new node
 <a href="https://cloud.githubusercontent.com/assets/14345411/12729421/deeedaf8-c926-11e5-86be-49c2fdd02d33.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12729421/deeedaf8-c926-11e5-86be-49c2fdd02d33.png" width="30%" ></a>
 
 [test_data_missing]: <https://github.com/cdd1969/pygwa/tree/tutorials/test_data_missing.xlsx>
-[tutorial01]: <https://github.com/cdd1969/pygwa/tree/tutorials/01_Read_Excel_File/01_Read_Excel_File.md>
+[tutorial01]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-01:-Read-Excel-File>
