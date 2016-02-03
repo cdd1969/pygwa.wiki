@@ -6,7 +6,7 @@ Load the test data as described in the [first tutorial][tutorial01]. Additionall
 <a href="https://cloud.githubusercontent.com/assets/14345411/12781256/87ccd2b8-ca73-11e5-9b9b-e660e50848c5.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12781256/87ccd2b8-ca73-11e5-9b9b-e660e50848c5.png" width="30%" ></a>
 
 ##### Step 2
-Now select node "Serfes Filter.0" and take a look at *Node Controls*. Select a column with date-time information in *datetime*. Then hit the button *Calculate N* to get the number of measurements per day in current data-set automatically or manually type an integer (not recommended). An integer 144 appears in the field *N* of *Node Controls* (the test data-set contains measurements every 10 minutes, making it 24*60/10 = 144 measurements per day). This *N* is a key parameter for further processing (see [method description][serfes91] for details). Finally click *Apply Filter* button.
+Now select node "Serfes Filter.0" and take a look at *Node Controls*. Select a column with date-time information in *datetime*. Then hit the button *Calculate N* to get the number of measurements per day in current data-set automatically or manually type an integer (not recommended). An integer 144 appears in the field *N* of *Node Controls* (the test data-set contains measurements every 10 minutes, making it 24\*60/10 = 144 measurements per day). This *N* is a key parameter for further processing (see [method description][serfes91] for details). Finally click *Apply Filter* button.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12781257/87e57070-ca73-11e5-83b1-e8b01518951c.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12781257/87e57070-ca73-11e5-83b1-e8b01518951c.png" width="30%" ></a>
 
