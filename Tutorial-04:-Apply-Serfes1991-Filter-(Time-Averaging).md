@@ -1,7 +1,7 @@
 <script language="javascript" type="text/javascript">
 var fig01 = "https://cloud.githubusercontent.com/assets/14345411/12705885/2849658c-c879-11e5-93f4-53c3d82c6aa0.png"; 
 </script>
-<a href="2.html" onclick="location.href=this.href+'?key='+scrt_var;return false;">Link</a>
+<a href="2.html" onclick="location.href=this.href+'?key='+fig01;return false;">Link</a>
 
 # Tutorial 04: Apply Serfes1991 Filter (Time-Averaging)
 
