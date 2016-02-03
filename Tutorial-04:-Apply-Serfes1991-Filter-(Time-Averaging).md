@@ -8,7 +8,7 @@ var fig01 = "https://cloud.githubusercontent.com/assets/14345411/12705885/284965
 ##### Step 1
 Load the test data as described in the [first tutorial][tutorial01].
 
-<a href="fig01"><img src="fig01" width="30%" ></a>
+<a href=fig01><img src=fig01 width="30%" ></a>
 
 ##### Step 2 (method 1 - quick and dirty)
 
