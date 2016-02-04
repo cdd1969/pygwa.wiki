@@ -17,6 +17,7 @@ Load the test data and detect peaks of river hydrograph as described in [this tu
 In order to pick groundwater-level values of wells corresponding with each river peak, add node of type **pickEqualDates**. New node has two input terminals: "datePattern" and "toPick".
 - Connect terminal "datePattern" with data-set, that contains the datetime of interest (in our case it is datetime of the river peaks). So connect it with node "detectPeaks_ts.0"
 - Connect terminal "toPick" with data-set, from which we will extract the values of interest. Connect it with node "readXLS.0". Note: on the screenshot it has been done via node **pipe** to enhance flowchart's readability.
+
 Now select the node "pickEqualDates.0" and select *datetime \<datePattern\>* and *datetime \<toPick\>* within its *Node Controls*. In this example we will investigate low-water peaks, therefore in *datetime \<datePattern\>* position "time_min* is selected.
 
 <a href=""><img src="" width="30%" ></a>
