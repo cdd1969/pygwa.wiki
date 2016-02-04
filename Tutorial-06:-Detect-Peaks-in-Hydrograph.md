@@ -22,7 +22,7 @@ or in our case
 
 ``` 12.42/2 - 1 <= "time-distance" <= 12.42/2 + 1 ```
 
-If "time-distance" between two peaks does not meet this criteria, a red line is drawn between them and an item with actual "time-distance" is added to the legend (see screenshot). Moreover for each "error" an value 1 is added to the parameter *Errors* in the *Period Check Params*. This "errors" do not block the output, meaning that the peak-detection result can be accessed via terminal "peaks" of node **detectPeaks** even thought *Errors* > 0.
+If "time-distance" between two peaks does not meet this criteria, a red line is drawn between them and an item with actual "time-distance" (labeled "dt") is added to the legend (see screenshot). Moreover for each "error" an value 1 is added to the parameter *Errors* in the *Period Check Params*. This "errors" do not block the output, meaning that the peak-detection result can be accessed via terminal "peaks" of node **detectPeaks** even thought *Errors* > 0.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12783784/bb88834e-ca83-11e5-9e73-d414a136f579.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12783784/bb88834e-ca83-11e5-9e73-d414a136f579.png" width="30%" ></a>
 <a href="https://cloud.githubusercontent.com/assets/14345411/12783786/be59f526-ca83-11e5-896e-7c7d146904a6.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12783786/be59f526-ca83-11e5-896e-7c7d146904a6.png" width="30%" ></a>
