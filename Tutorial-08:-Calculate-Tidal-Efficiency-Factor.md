@@ -12,7 +12,7 @@ Now we need to match peaks of "River" and "Well_1", or in other words for each p
 - the well low-water peak has closest time to river low-water peak
 - we consider searching well peaks that have time-delay up to 1 hour regarding river low-water peak.
 
-Select the node and proceed with setting parameters^ *Match Option* - "Closest Time"; *Match Column* - "time_min"; *side* - "right (>=t)", *use_window* - True; *window* - "1". Also add **QuickView** node to view the results of matching. Result is a table with following 16 columns (first 8 columns describe the data-set passed to "W_peaks" terminal, the last 8 columns have prefix "md_" and describe the data-set in terminal "GW_peaks"):
+Select the node and proceed with setting parameters^ *Match Option* - "Closest Time"; *Match Column* - "time_min"; *side* - "right (>=t)", *use_window* - True; *window* - "1". Also add **QuickView** node to view the results of matching. Result is a table with following 16 columns (first 8 columns describe the data-set passed to "W_peaks" terminal, the last 8 columns have prefix "md_" and describe **m**atche**d** peaks from the data-set in terminal "GW_peaks"):
 - **N**: index of the tidal cycle
 - **ind_min**: index of the current low-water peak value within the original hydrograph array.
 - **ind_max**: index of the current high-water peak value within the original hydrograph array.
@@ -21,7 +21,7 @@ Select the node and proceed with setting parameters^ *Match Option* - "Closest T
 - **val_min**: actually the value of the current low-water peak.
 - **val_max**: actually the value of the current high-water peak.
 - **tidehub**: difference between "val_min" and "val_max"
-- another 8 columns with prefix **md_** are analogous.
+- another 8 columns with prefix **md_** are analogous and describe **m**atche**d** data.
 
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12820906/5a693ffc-cb61-11e5-9106-6fea992354a6.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820906/5a693ffc-cb61-11e5-9106-6fea992354a6.png" width="30%" ></a>
