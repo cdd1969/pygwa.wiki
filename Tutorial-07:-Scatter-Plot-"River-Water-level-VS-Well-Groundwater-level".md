@@ -1,6 +1,6 @@
 # Tutorial 07: Scatter Plot "River Water-level VS Well Groundwater-level"
 
-This tutorial describes how to ...
+This tutorial describes how to create a scatter plot of river water-level versus corresponding groundwater-level values.
 
 **Algorithm**:
 - load data (step 1)
