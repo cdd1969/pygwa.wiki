@@ -25,13 +25,13 @@ Select the node and proceed with setting parameters^ *Match Option* - "Closest T
 
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12820906/5a693ffc-cb61-11e5-9106-6fea992354a6.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820906/5a693ffc-cb61-11e5-9106-6fea992354a6.png" width="30%" ></a>
-<a href="https://cloud.githubusercontent.com/assets/14345411/12820910/5d024f24-cb61-11e5-81bd-b5e91de391c5.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820910/5d024f24-cb61-11e5-81bd-b5e91de391c5.png" width="60%" ></a>
+<a href="https://cloud.githubusercontent.com/assets/14345411/12820910/5d024f24-cb61-11e5-81bd-b5e91de391c5.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820910/5d024f24-cb61-11e5-81bd-b5e91de391c5.png" width="50%" ></a>
 
 
 #### Step 3
 Add node **tidalEfficiency** and connect it to original data-set (terminal *df*, acronym for "data-frame") and to matched peaks (terminal *matched_peaks*). Set proper values for parameters *river* (river hydrograph), *gw* (groundwater hydrograph) and *datetime* (column with date-time information). These three params are related to the original data-set passed to terminal *df*! Finally choose computation *method*. The determined Tidal Efficiency Factor will be displayed in *Node Controls* under *E =* and will be placed to the output terminal *E* of the node "tidalEfficiency.0"
 
-<a href="https://cloud.githubusercontent.com/assets/14345411/12820952/980d634c-cb61-11e5-8af6-26685da1f619.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820952/980d634c-cb61-11e5-8af6-26685da1f619.png" width="60%" ></a>
+<a href="https://cloud.githubusercontent.com/assets/14345411/12820952/980d634c-cb61-11e5-8af6-26685da1f619.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820952/980d634c-cb61-11e5-8af6-26685da1f619.png" width="30%" ></a>
 
 [tutorial01]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-01:-Read-Excel-File>
 [tutorial06]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-06:-Detect-Peaks-in-Hydrograph>
