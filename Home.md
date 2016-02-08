@@ -1,8 +1,8 @@
 Welcome to the **PyGWA** wiki!
 Please choose your topic from the sidebar on the right.
 
-1. [What is PyGWA?](#What-is-PyGWA?)
-2. [What is PyGWA?](#What-is-PyGWA-for?)
+1. [What is PyGWA?](#what-is-pygwa)
+2. [What is PyGWA?](#what-is-pygwa-for)
 
 
 # What is PyGWA?
