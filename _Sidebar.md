@@ -1,15 +1,10 @@
 **Tutorials**
-1. [[Tutorial 01: Read Excel File]]
-2. [[Read Excel File|Tutorial 01: Read Excel File]]
-* [[Tutorial 02: Plot Timeseries]]
-* [[Tutorial 03: Interpolate Missing Data]]
-* [[Tutorial 04: Apply Serfes1991 Filter (Time Averaging)]]
-* [[Tutorial 05: Export Results]]
-* [[Tutorial 06: Detect Peaks in Hydrograph]]
-* [[Tutorial 07: Scatter Plot "River Water level VS Well Groundwater level"]]
-* [[Tutorial 08: Calculate Tidal Efficiency Factor]]
-* [[Tutorial 09: Calculate Timelag]]
-
-
-
-[Read Excel File]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-01:-Read-Excel-File>
+* [[1. Read Excel File|Tutorial 01: Read Excel File]]
+* [[2. Plot Timeseries|Tutorial 02: Plot Timeseries]]
+* [[3. Interpolate Missing Data|Tutorial 03: Interpolate Missing Data]]
+* [[4. Apply Serfes1991 Filter|Tutorial 04: Apply Serfes1991 Filter (Time Averaging)]]
+* [[5. Export Results|Tutorial 05: Export Results]]
+* [[6. Detect Peaks in Hydrograph|Tutorial 06: Detect Peaks in Hydrograph]]
+* [[7. Scatter Plot "River WL vs. Well GWL"|Tutorial 07: Scatter Plot "River Water level VS Well Groundwater level"]]
+* [[8. Tidal Efficiency Factor|Tutorial 08: Calculate Tidal Efficiency Factor]]
+* [[9. Timelag|Tutorial 09: Calculate Timelag]]
