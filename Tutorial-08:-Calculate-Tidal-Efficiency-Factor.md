@@ -1,6 +1,6 @@
 # Tutorial 08: Calculate Tidal Efficiency Factor
 
-...
+This tutorial explains how to calculate *Tidal Efficiency Factor* (the ration of piezometric level amplitude to tidal amplitude)
 
 #### Step 1
 Load the test data as described in the [first tutorial][tutorial01]. Add two nodes of type **detectPeaks_ts** (they are named as "peak_river" and "peak_gw1" on the screenshot below) and detect peaks for "River" and "Well\_1" (see [this tutorial][tutorial06] for details)
