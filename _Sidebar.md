@@ -1,6 +1,6 @@
 **Tutorials**
-* [[Tutorial 01: Read Excel File]]
-* [[Read Excel File]]
+1. [[Tutorial 01: Read Excel File]]
+2. [[Read Excel File|Tutorial 01: Read Excel File]]
 * [[Tutorial 02: Plot Timeseries]]
 * [[Tutorial 03: Interpolate Missing Data]]
 * [[Tutorial 04: Apply Serfes1991 Filter (Time Averaging)]]
