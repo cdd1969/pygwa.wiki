@@ -7,7 +7,8 @@
 * [[Installation]]
 * [[Run PyGWA]]
 
-
+**Node description**
+* [[detectPeaks|Node: detectPeaks]]
 
 **Tutorials**
 * [[1. Read Excel File|Tutorial 01: Read Excel File]]
