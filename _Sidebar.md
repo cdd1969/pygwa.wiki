@@ -7,8 +7,9 @@
 * [[Installation]]
 * [[Run PyGWA]]
 
-**Node description**
+**Node Library**
 * [[detectPeaks|Node: detectPeaks]]
+* [[interpolateDF|Node: interpolateDF]]
 
 **Tutorials**
 * [[1. Read Excel File|Tutorial 01: Read Excel File]]
