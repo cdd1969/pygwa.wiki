@@ -1,5 +1,8 @@
 **Introduction**
-* [[Home]]
+* [[Intro|Home]]
+* [[Installation]]
+* [[Getting Started]]
+
 
 **Tutorials**
 * [[1. Read Excel File|Tutorial 01: Read Excel File]]
