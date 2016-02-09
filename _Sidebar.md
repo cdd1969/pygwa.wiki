@@ -4,6 +4,7 @@
 
 **Getting Started**
 * [[Running the app]]
+* [[User Interface]]
 
 
 **Tutorials**
