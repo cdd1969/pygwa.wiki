@@ -8,6 +8,7 @@
 * [[Run PyGWA]]
 
 **Node Library**
+* [[readCSV|Node: readCSV]]
 * [[detectPeaks|Node: detectPeaks]]
 * [[interpolateDF|Node: interpolateDF]]
 
