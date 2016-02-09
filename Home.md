@@ -13,7 +13,7 @@ PyGWA is a python-application that targets several problems in tidal-influenced 
 
 PyGWA was designed to solve some specific [problems](#probs), but it can be easily extended with simple python scripts to meet user needs.
 
-### Problems that PyGWA can handle <a name="probs"></a>
+#### Problems that PyGWA can handle <a name="probs"></a>
 - determination of the Tidal Efficiency
 - determination of the Timelag
 - determination of the aquifer Diffusivity
@@ -24,7 +24,7 @@ PyGWA was designed to solve some specific [problems](#probs), but it can be easi
 
 PyGWA has the "node-flowchart" design concept. This means that the  workflow is organised in a way that the whole problem is broken into smaller sub-problems. To solve a problem, user creates a flowchart, where each of flowchart-nodes is responsible for one particular sub-problem. This brings additional modularity and transparency to the workflow. 
 
-### Flowchart-node classification
+#### Flowchart-node classification
 - **Input nodes**. Have only output terminal(-s) and cannot receive any data from other nodes.
 - **Process nodes**. Have both input and output terminals and can both receive and transmit the data.
 - **Output nodes**. Have only input terminal(-s) and cannot transmit any data further.
@@ -39,7 +39,7 @@ Each of flowchart-nodes has a back- and front-end. Front-end relies on the PyQtG
 
 User provides a data-input node and a processing node. When the second is connected to the first, the data-flow occurs from the 1st to the 2nd node. At the moment when the 2nd node receives data, it activates the processing script and places the processed result to it's output terminal. This step can be repeated with new node.
 
-### Typical workflow will include:
+#### Typical workflow will include:
 - add flowchart-nodes (input, process, output)
 - set data flow between nodes by connecting them
 - adjust nodes controls
