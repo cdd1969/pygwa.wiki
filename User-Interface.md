@@ -1,5 +1,3 @@
-1. [Basics of the UI](#basics-of-the-ui)
-
 <a href="https://cloud.githubusercontent.com/assets/14345411/12919288/b1fe6342-cf43-11e5-899b-b926e1c1f5e5.png"><img align="right" src="https://cloud.githubusercontent.com/assets/14345411/12919288/b1fe6342-cf43-11e5-899b-b926e1c1f5e5.png" width="50%" ></a>
 The GUI of PyGWA consist of 6 main parts:
 
@@ -48,9 +46,17 @@ This is the area where the nodes are placed and the connections between them are
 
 Node Library shows all registered node types in a treewidget. The search field above it can be used fo quick search. Note, that the Node Library is a dock-widget and therefore may be moved.
 
-<img src="https://cloud.githubusercontent.com/assets/14345411/12922215/c95d598c-cf50-11e5-9bf8-8cb5e2aa72a6.png" width="15%">
+<img src="https://cloud.githubusercontent.com/assets/14345411/12922514/19a5a6dc-cf52-11e5-8f5a-93540c3acb4e.png" width="20%">
 
 
 ## 4. Selected Node Controls <a name="iv"></a>
+
+This dock-widget shows controls (or node user interface) for a selected node. Most nodes do have controls (e.g. node *Pipe* doesn't). These controls can **(1)** either represent parameters that will be passed to the node back-end processing script (these params are usually checkbox, text-field, combobox, spinbox etc.) or **(2)** trigger action (push-buttons). Sometimes, the change of the parameter will propagate execution of the back-end script as well (e.g. node *makeTimeseriesCurve*).
+
+Below two examples of different node's UI are shown.
+
+<img src="https://cloud.githubusercontent.com/assets/14345411/12922649/a8437a22-cf52-11e5-9bc3-70c428a35817.png" width="20%">
+<img src="https://cloud.githubusercontent.com/assets/14345411/12922649/a8437a22-cf52-11e5-9bc3-70c428a35817.png" width="20%">
+
 ## 5. Hover Info <a name="v"></a>
 ## 6. Selected Node Info <a name="vi"></a>
