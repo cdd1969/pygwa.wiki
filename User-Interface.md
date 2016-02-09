@@ -46,7 +46,7 @@ This is the area where the nodes are placed and the connections between them are
 
 Node Library shows all registered node types in a treewidget. The search field above it can be used fo quick search. Note, that the Node Library is a dock-widget and therefore may be moved.
 
-<img src="https://cloud.githubusercontent.com/assets/14345411/12922514/19a5a6dc-cf52-11e5-8f5a-93540c3acb4e.png" width="20%">
+<img src="https://cloud.githubusercontent.com/assets/14345411/12922514/19a5a6dc-cf52-11e5-8f5a-93540c3acb4e.png" width="25%">
 
 
 ## 4. Selected Node Controls <a name="iv"></a>
@@ -55,8 +55,16 @@ This dock-widget shows controls (or node user interface) for a selected node. Mo
 
 Below two examples of different node's UI are shown.
 
-<img src="https://cloud.githubusercontent.com/assets/14345411/12922649/a8437a22-cf52-11e5-9bc3-70c428a35817.png" width="20%">
-<img src="https://cloud.githubusercontent.com/assets/14345411/12922649/a8437a22-cf52-11e5-9bc3-70c428a35817.png" width="20%">
+<img src="https://cloud.githubusercontent.com/assets/14345411/12922649/a8437a22-cf52-11e5-9bc3-70c428a35817.png" width="25%">
+<img src="https://cloud.githubusercontent.com/assets/14345411/12922649/a8437a22-cf52-11e5-9bc3-70c428a35817.png" width="25%">
 
 ## 5. Hover Info <a name="v"></a>
+
+This dock-widget shows information about the data that is located in the hoovered terminal.
+
 ## 6. Selected Node Info <a name="vi"></a>
+
+This dock-widget shows:
+- a short description of the selected node.
+- data that is stored in node's terminal(-s)
+- (**!!!**) exceptions and a traceback if any error occur during processing. This is extremely useful to understand what is going wrong.
