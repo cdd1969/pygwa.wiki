@@ -1,16 +1,56 @@
 1. [Basics of the UI](#basics-of-the-ui)
 
------
-
-## Basics of the UI
-
 <a href="https://cloud.githubusercontent.com/assets/14345411/12919288/b1fe6342-cf43-11e5-899b-b926e1c1f5e5.png"><img align="right" src="https://cloud.githubusercontent.com/assets/14345411/12919288/b1fe6342-cf43-11e5-899b-b926e1c1f5e5.png" width="50%" ></a>
 The GUI of PyGWA consist of 6 main parts:
 
 
-1. main menu and the flowchart
-2. main flowchart canvas
-3. node library
-4. selected node controls
-5. hover info
-6. selected node info
+1. [Main Menu and the Toolbar](#i)
+2. [Flowchart Canvas](#ii)
+3. [Node Library](#iii)
+4. [Selected Node Controls](#iv)
+5. [Hover Info](#v)
+6. [Selected Node Info](#vi)
+
+## 1. Main Menu and the Toolbar <a name="i"></a>
+
+Main Menu contains following positions:
+
+* Menu
+ * Flowchart
+    * New
+    * Save (<kbd>Ctrl</kbd>+<kbd>s</kbd>)
+    * Save As (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>s</kbd>)
+    * Load (<kbd>Ctrl</kbd>+<kbd>O</kbd>)
+ * Library
+    * Add new Node
+ * Quit (<kbd>Alt</kbd>+<kbd>F4</kbd>)
+* Help
+  * Documentation
+  * About
+
+The submenu *Menu > Flowchart* allows user to save and restore flowcharts. Flowcharts are saved into ASCII files  with *.fc* extension.
+
+The submenu *Menu > Library* gives controls over the existing node library. In future it is planned to add feature to upload custom-nodes directly via this menu. Currently not implemented.
+
+## 2. Flowchart Canvas <a name="ii"></a>
+
+This is the area where the nodes are placed and the connections between them are initialized.
+
+- **Pan** - pan with LMB
+- **Zoom** - use mouse wheel
+- **Add node** - drag'n'drop node to the canvas area from the [node library](#iii)
+- **Move node** - drag the node with LMB
+- **Connect nodes** - simply draw a line between input and output terminals of two different nodes
+- **Select node/connection** - click on it
+- **Remove node/connection** - select the node/connection and press <kbd>Del</kbd>
+
+## 3. Node Library <a name="iii"></a>
+
+Node Library shows all registered node types in a treewidget. The search field above it can be used fo quick search. Note, that the Node Library is a dock-widget and therefore may be moved.
+
+<img src="https://cloud.githubusercontent.com/assets/14345411/12922215/c95d598c-cf50-11e5-9bf8-8cb5e2aa72a6.png" width="15%">
+
+
+## 4. Selected Node Controls <a name="iv"></a>
+## 5. Hover Info <a name="v"></a>
+## 6. Selected Node Info <a name="vi"></a>
