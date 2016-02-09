@@ -3,7 +3,7 @@
 * [[Installation]]
 
 **Getting Started**
-* [[Running the app]]
+* [[Starting PyGWA]]
 * [[User Interface]]
 
 
