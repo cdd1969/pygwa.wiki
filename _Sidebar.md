@@ -1,7 +1,9 @@
 **Introduction**
 * [[Intro|Home]]
 * [[Installation]]
-* [[Getting Started]]
+
+**Getting Started**
+* [[Running the app]]
 
 
 **Tutorials**
