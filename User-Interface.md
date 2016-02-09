@@ -55,7 +55,7 @@ This dock-widget shows controls (or node user interface) for a selected node. Mo
 
 Below two examples of different node's UI are shown.
 
-<img src="https://cloud.githubusercontent.com/assets/14345411/12922649/a8437a22-cf52-11e5-9bc3-70c428a35817.png" width="25%">
+<img src="https://cloud.githubusercontent.com/assets/14345411/12922648/a82a4bc4-cf52-11e5-96da-e18d7189026a.png" width="25%">
 <img src="https://cloud.githubusercontent.com/assets/14345411/12922649/a8437a22-cf52-11e5-9bc3-70c428a35817.png" width="25%">
 
 ## 5. Hover Info <a name="v"></a>
