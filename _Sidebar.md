@@ -1,5 +1,6 @@
 **Introduction**
 * [[Intro|Home]]
+* [[Terminology]]
 * [[User Interface]]
 
 
