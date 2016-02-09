@@ -3,7 +3,7 @@
 * [[Installation]]
 
 **Getting Started**
-* [[Starting PyGWA]]
+* [[Run PyGWA]]
 * [[User Interface]]
 
 
