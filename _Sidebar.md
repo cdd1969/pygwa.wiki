@@ -1,4 +1,4 @@
-[Home]
+[[Home]]
 
 **Tutorials**
 * [[1. Read Excel File|Tutorial 01: Read Excel File]]
