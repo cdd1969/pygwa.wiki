@@ -20,7 +20,7 @@ Before installing the PyGWA make sure, that all of the mentioned below dependenc
 
 ## Installation
 
-No specific installation is needed for PyGWA. Make sure you have installed all the required dependencies, then download the [source-code][pygwa_source] from GitHub repo and place it anywhere on your machine. Now you may launch the tool by executing *pygwa.py* file.
+No specific installation is needed for PyGWA. Make sure all required dependencies are fulfilled, then download the [source-code][pygwa_source] from GitHub repo and place it anywhere on your machine. Now you may launch the tool by executing *pygwa.py* file.
 
 Alternatively you want to use console:
 ```sh
