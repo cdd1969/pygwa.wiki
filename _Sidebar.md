@@ -1,10 +1,12 @@
 **Introduction**
 * [[Intro|Home]]
-* [[Installation]]
+* [[User Interface]]
+
 
 **Getting Started**
+* [[Installation]]
 * [[Run PyGWA]]
-* [[User Interface]]
+
 
 
 **Tutorials**
