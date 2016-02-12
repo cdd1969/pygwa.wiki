@@ -1,5 +1,9 @@
 This page will give a brief overview of the terminology that is going to be used throughout the documentation.
 
+1. [Node](#node)
+2. [Node Connections](#node-connections)
+3. [Flowchart](#flowchart)
+
 ## Node
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/13012933/a5836db2-d1ad-11e5-9ec3-b07893241839.png"><img align="right" src="https://cloud.githubusercontent.com/assets/14345411/13012933/a5836db2-d1ad-11e5-9ec3-b07893241839.png" width="50%" ></a>
