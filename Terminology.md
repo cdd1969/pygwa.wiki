@@ -22,8 +22,11 @@ Sometimes the main processing script will be referred as a ***node's back-end***
 <a href="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png"><img align="right" src="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png" width="60%" ></a>
 The scheme below shows the typical node-to-node interaction and defines the ***Connection*** term. The connection allows data to flow between the nodes. It is important that the data-flow always occurs in the direction from an ***Output Terminal*** of one node to an ***Input Terminal*** of another node. The number of connection from one terminal is not limited (e.g. a node can be connected with 5 other nodes).
 
-The scheme also defines three types of the node: ***input node***, ***processing node***, ***output node***. An input node has only lacks input terminal, where an output node lacks output terminal. A processing node has both types of terminals.
+The scheme also defines three types of the node: ***input node***, ***processing node***, ***output node***.
 
+- ***Input nodes***. Have only output terminal(-s) and cannot receive any data from other nodes.
+- ***Processing nodes***. Have both input and output terminals and can both receive and transmit the data.
+- ***Output nodes***. Have only input terminal(-s) and cannot transmit any data further.
 
 
 ## Flowchart
