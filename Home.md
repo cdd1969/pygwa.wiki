@@ -1,3 +1,5 @@
+# Welcome to the PyGWA wiki!
+
 1. [What is PyGWA?](#what-is-pygwa)
 2. [What is PyGWA For?](#what-is-pygwa-for)
 3. [What Design Principles Underlie PyGWA?](#what-design-principles-underlie-pygwa)
