@@ -22,12 +22,7 @@ PyGWA was designed to solve some specific [problems](#probs), but it can be easi
 
 ## What Design Principles Underlie PyGWA?
 
-PyGWA has the "node-flowchart" design concept. This means that the  workflow is organised in a way that the whole problem is broken into smaller sub-problems. To solve a problem, user creates a flowchart, where each of flowchart-nodes is responsible for one particular sub-problem. This brings additional modularity and transparency to the workflow. 
-
-#### Flowchart-node classification
-- **Input nodes**. Have only output terminal(-s) and cannot receive any data from other nodes.
-- **Process nodes**. Have both input and output terminals and can both receive and transmit the data.
-- **Output nodes**. Have only input terminal(-s) and cannot transmit any data further.
+PyGWA has the "node-flowchart" design concept. This means that the  workflow is organised in a way that the whole problem is broken into smaller sub-problems. To solve a problem, user creates a flowchart, where each of flowchart-nodes is responsible for one particular sub-problem. This brings additional modularity and transparency to the workflow.
 
 For example the task "determine the mean hydraulic gradient in tidal-influenced aquifer" may have following solution algorithm:
 
@@ -35,7 +30,7 @@ For example the task "determine the mean hydraulic gradient in tidal-influenced 
 
 ## How Does PyGWA Accomplish Its Goals?
 
-Each of flowchart-nodes has a back- and front-end. Front-end relies on the PyQtGraph and is responsible for the node-GUI and data transmission. Back-end is the core python script that processes data.
+Each of flowchart-nodes has a back- and front-end (see [Terminology](https://github.com/cdd1969/pygwa/wiki/Terminology)). Front-end relies on the PyQtGraph and is responsible for the node-GUI and data transmission. Back-end is the core python script that processes data.
 
 User provides a data-input node and a processing node. When two nodes are connected, the data-flow occurs from the output terminal of one node to the input terminal of the other node. At the moment when the 2nd node receives data, it activates the processing script (back-end) and places the processed result to it's output terminal.
 
