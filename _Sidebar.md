@@ -8,11 +8,6 @@
 * [[Installation]]
 * [[Run PyGWA]]
 
-**Node Library**
-* [[readCSV|Node: readCSV]]
-* [[detectPeaks|Node: detectPeaks]]
-* [[interpolateDF|Node: interpolateDF]]
-
 **Tutorials**
 * [[1. Read Excel File|Tutorial 01: Read Excel File]]
 * [[2. Plot Timeseries|Tutorial 02: Plot Timeseries]]
@@ -23,3 +18,8 @@
 * [[7. Scatter Plot "River WL vs. Well GWL"|Tutorial 07: Scatter Plot "River Water level VS Well Groundwater level"]]
 * [[8. Tidal Efficiency Factor|Tutorial 08: Calculate Tidal Efficiency Factor]]
 * [[9. Timelag|Tutorial 09: Calculate Timelag]]
+
+**Node Library**
+* [[readCSV|Node: readCSV]]
+* [[detectPeaks|Node: detectPeaks]]
+* [[interpolateDF|Node: interpolateDF]]
