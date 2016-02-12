@@ -51,7 +51,7 @@ Node Library shows all registered node types in a treewidget. The search field a
 
 ## 4. Selected Node Controls <a name="iv"></a>
 
-This dock-widget shows controls (or node user interface) for a selected node. Most nodes do have controls (e.g. node *Pipe* doesn't). These controls can **(1)** either represent parameters that will be passed to the node back-end processing script (these params are usually checkbox, text-field, combobox, spinbox etc.) or **(2)** trigger action (push-buttons). Sometimes, the change of the parameter will propagate execution of the back-end script as well (e.g. node *makeTimeseriesCurve*).
+This dock-widget shows controls (node User Interface(UI)/node Control Unit) of the selected node. Most nodes do have controls (e.g. node *Pipe* doesn't). These controls can **(1)** either represent parameters that will be passed to the node back-end processing script (these params are usually checkbox, text-field, combobox, spinbox etc.) or **(2)** trigger action (push-buttons). Sometimes, the change of the parameter will propagate execution of the back-end script as well (e.g. node *makeTimeseriesCurve*).
 
 Below two examples of different node's UI are shown.
 
