@@ -3,7 +3,7 @@ This page will give a brief overview of the terminology that is going to be used
 ## Node
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/13012933/a5836db2-d1ad-11e5-9ec3-b07893241839.png"><img align="right" src="https://cloud.githubusercontent.com/assets/14345411/13012933/a5836db2-d1ad-11e5-9ec3-b07893241839.png" width="50%" ></a>
-The typical node usually (some nodes do lack input or output terminals) consist of:
+A ***Node*** is an object which is responsible for solving some task. A node include a graphical representation (what we see on the screen) and the solving routine (which does the job behind the scenes). The typical node usually consist of:
 * Input Terminal(-s)
 * Controls User Interface
 * Main Processing Script
@@ -21,3 +21,7 @@ The scheme below shows the typical node-to-node interaction and defines the ***C
 The scheme also defines three types of the node: ***input node***, ***processing node***, ***output node***. An input node has only lacks input terminal, where an output node lacks output terminal. A processing node has both types of terminals.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png"><img src="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png" width="60%" ></a>
+
+## Flowchart
+
+A ***Flowchart*** here is a set of nodes, their controls and connections between them.
