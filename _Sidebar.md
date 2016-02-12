@@ -1,12 +1,11 @@
 **Introduction**
 * [[Intro|Home]]
 * [[Terminology]]
-* [[User Interface]]
-
 
 **Getting Started**
 * [[Installation]]
 * [[Run PyGWA]]
+* [[User Interface]]
 
 **Tutorials**
 * [[1. Read Excel File|Tutorial 01: Read Excel File]]
