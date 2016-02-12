@@ -15,12 +15,12 @@ The ***Input Terminal*** receives data from other node. Then the data is passed 
 Sometimes the main processing script will be referred as a ***node's back-end***, and everything else - as a ***node's front end***
 
 ## Node Connections
-
+<a href="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png"><img align="right" src="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png" width="60%" ></a>
 The scheme below shows the typical node-to-node interaction and defines the ***Connection*** term. The connection allows data to flow between the nodes. It is important that the data-flow always occurs in the direction from an ***Output Terminal*** of one node to an ***Input Terminal*** of another node. The number of connection from one terminal is not limited (e.g. a node can be connected with 5 other nodes).
 
 The scheme also defines three types of the node: ***input node***, ***processing node***, ***output node***. An input node has only lacks input terminal, where an output node lacks output terminal. A processing node has both types of terminals.
 
-<a href="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png"><img src="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png" width="60%" ></a>
+
 
 ## Flowchart
 
