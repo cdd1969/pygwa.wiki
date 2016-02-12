@@ -10,10 +10,14 @@ The typical node usually (some nodes do lack input or output terminals) consist 
 * Output Terminal(-s)
 
 
-The input terminal receives data from other node. Then the data is passed to a control unit, which has an User Interface. There user can interact with data (e.g. choose data-columns from a passed table) and set additional parameters (e.g. define the color of the curve). Then the data plus parameters defined in the control units are passed to the Main Processing Script, where all computations are done. Finally the result is placed into the output terminal.
+The ***Input Terminal*** receives data from other node. Then the data is passed to a ***Control Unit***, which has a User Interface. There user can interact with data (e.g. choose data-columns from a passed table) and set additional parameters (e.g. define the color of the curve). Then the data plus parameters defined in the control units are passed to the ***Main Processing Script***, where all computations are done. Finally the result is placed into the ***Output Terminal***. A node may have more then one input/output terminals.
+
+Sometimes the main processing script will be referred as a ***node's back-end***, and everything else - as a ***node's front end***
 
 ## Node Connections
 
-The scheme below shows the typical node-to-node interaction and defines following terms: ***Connection***, ***Input Terminal***, ***Output Terminal***. It is important that the data-flow always occurs in the direction from an output terminal of one node to an input terminal of another node.
+The scheme below shows the typical node-to-node interaction and defines the ***Connection*** term. The connection allows data to flow between the nodes. It is important that the data-flow always occurs in the direction from an ***Output Terminal*** of one node to an ***Input Terminal*** of another node. The number of connection from one terminal is not limited (e.g. a node can be connected with 5 other nodes).
 
-<a href="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png"><img src="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png" width="50%" ></a>
+The scheme also defines three types of the node: ***input node***, ***processing node***, ***output node***. An input node has only lacks input terminal, where an output node lacks output terminal. A processing node has both types of terminals.
+
+<a href="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png"><img src="https://cloud.githubusercontent.com/assets/14345411/13012848/4cc07bca-d1ad-11e5-99c1-9a9cb8fcce03.png" width="60%" ></a>
