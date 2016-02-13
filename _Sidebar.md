@@ -19,9 +19,11 @@
 * [[9. Timelag|Tutorial 09: Calculate Timelag]]
 
 **Node Library**
-* [[Create Custom Node]]
-* [[Add Custom Node to Library]]
+
 * [[Default Nodes]]
   * [[readCSV|Node: readCSV]]
   * [[detectPeaks|Node: detectPeaks]]
   * [[interpolateDF|Node: interpolateDF]]
+* Advanced
+  * [[Create Custom Node]]
+  * [[Add Custom Node to Library]]
