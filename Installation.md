@@ -7,7 +7,7 @@
 
 Before installing the PyGWA make sure, that all of the mentioned below dependencies are successfully installed.
 
-**You may follow step-by-step instructions for [SUSE][Installation SUSE Linux] and [UBUNTU][Installation Ubuntu] Linux.**
+**You may follow step-by-step instructions for [SUSE|Installation SUSE Linux] and [UBUNTU|Installation Ubuntu] Linux.**
 
 - Program is known to run on Linux
 - [Python 2.7][python2]
