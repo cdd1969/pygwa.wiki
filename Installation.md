@@ -1,38 +1,44 @@
-1. [Requirements](#requirements)
-2. [Installation](#installation)
+1. [Installation](#installation)
+2. [Requirements](#requirements)
 
 -----
 
+PyGWA is known to run on Linux systems. It has been tested with Ubuntu and SUSE versions.**You may follow step-by-step installation instructions for [SUSE][install_suse] and [UBUNTU][install_ubuntu] Linux.**
+
+## Installation
+
+No specific installation is needed for PyGWA. Make sure all required dependencies are fulfilled, then download the [source-code][pygwa_source] from GitHub repo and place it anywhere on your machine. Now you may launch the tool by executing *pygwa.py* file.
+
+**It is recommended to follow instructions for one of the supported systems [SUSE][install_suse], [UBUNTU][install_ubuntu]**
+
+If you already fulfilled all dependencies, you may download source code and launch it:
+```sh
+git clone https://github.com/cdd1969/pygwa.git pygwa
+cd pygwa
+python pygwa.py
+```
+
 ## Requirements
 
-Before installing the PyGWA make sure, that all of the mentioned below dependencies are successfully installed.
-
-**You may follow step-by-step instructions for [SUSE|Installation SUSE Linux] and [UBUNTU|Installation Ubuntu] Linux.**
+PyGWA has a large list of dependencies, including PyQt5 GUI libraries and scientific python packages. A list below gives an overview of requirements.
 
 - Program is known to run on Linux
 - [Python 2.7][python2]
 - py: [PyQt 5][pyqt5] (5.5)
 - py: [pyqtgraph][pyqtgraph]
     - version: branch *devel*, commit *fd7644345883d1a5d484c3fe4abcbf06f5c3c3b0*
+- py: [scipy][scipy]
+- py: [numpy][numpy]
 - py: [pandas][pandas] (>= 0.17.0)
 - py: [matplotlib][mpl] (>= 1.5.0)
+- py: [seaborn][seaborn]
 - py: [openpyxl][openpyxl] (1.8.6, not older!)
 - py: [xlwt][xlwt]
 
 
-## Installation
-
-No specific installation is needed for PyGWA. Make sure all required dependencies are fulfilled, then download the [source-code][pygwa_source] from GitHub repo and place it anywhere on your machine. Now you may launch the tool by executing *pygwa.py* file.
-
-Alternatively you want to use console:
-```sh
-$ git clone https://github.com/cdd1969/pygwa.git pygwa
-$ cd pygwa
-$ python pygwa.py
-```
-
-
-
+[scipy]: <http://www.scipy.org/index.html>
+[numpy]: <http://www.numpy.org/>
+[seaborn]: <http://stanford.edu/~mwaskom/software/seaborn/>
 [pygwa_source]: <https://github.com/cdd1969/pygwa/tree/master>
 [python2]: <https://www.python.org/downloads/>
 [qt5]: <http://www.qt.io/download/>
@@ -42,3 +48,5 @@ $ python pygwa.py
 [openpyxl]: <https://openpyxl.readthedocs.org/en/default/changes.html#id181>
 [xlwt]: <https://pypi.python.org/pypi/xlwt>
 [pyqtgraph]: <http://www.pyqtgraph.org/>
+[install_ubuntu]: <https://github.com/cdd1969/pygwa/wiki/Installation-Ubuntu-Linux>
+[install_suse]: <https://github.com/cdd1969/pygwa/wiki/Installation-SUSE-Linux>
