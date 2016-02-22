@@ -36,7 +36,7 @@ sudo pip install xlwt
 ``` sh
 sudo zypper install libqt5-qtbase-common-devel
 ```
-**Note:** *if you are using modern openSUSE you may need to make alias to qt5-version of qmake*.
+**Note:** *if you are using modern openSUSE you may need to make an alias to qt5-version of qmake*.
 ``` sh
 # for modern opensuse
 sudo ln -s /usr/lib64/qt5/bin/qmake /usr/bin/qmake
