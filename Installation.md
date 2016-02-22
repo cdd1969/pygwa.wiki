@@ -6,9 +6,11 @@
 ## Requirements
 
 Before installing the PyGWA make sure, that all of the mentioned below dependencies are successfully installed.
+
+**You may follow step-by-step instructions for [SUSE][Installation SUSE Linux] and [UBUNTU][Installation Ubuntu] Linux.**
+
 - Program is known to run on Linux
 - [Python 2.7][python2]
-- [QT 5][qt5] (5.4.1)
 - py: [PyQt 5][pyqt5] (5.5)
 - py: [pyqtgraph][pyqtgraph]
     - version: branch *devel*, commit *fd7644345883d1a5d484c3fe4abcbf06f5c3c3b0*
