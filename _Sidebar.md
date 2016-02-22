@@ -4,6 +4,8 @@
 
 **Getting Started**
 * [[Installation]]
+  * [[Ubuntu|Installation Ubuntu Linux]]
+  * [[SUSE|Installation SUSE Linux]]
 * [[Run PyGWA]]
 * [[User Interface]]
 
