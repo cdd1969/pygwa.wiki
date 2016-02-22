@@ -1,4 +1,6 @@
 1. [Installation](#installation)
+  * [Installation Ubuntu][install_ubuntu]
+  * [Installation SUSE][install_suse]
 2. [Requirements](#requirements)
 
 -----
