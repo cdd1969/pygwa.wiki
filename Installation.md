@@ -11,7 +11,7 @@ PyGWA is known to run on Linux systems. It has been tested with Ubuntu and SUSE 
 
 No specific installation is needed for PyGWA. Make sure all required dependencies are fulfilled, then download the [source-code][pygwa_source] from GitHub repo and place it anywhere on your machine. Now you may launch the tool by executing *pygwa.py* file.
 
-**It is recommended to follow instructions for one of the supported systems [SUSE][install_suse], [UBUNTU][install_ubuntu]**
+**It is recommended to follow instructions for one of the supported systems [Suse][install_suse], [Ubuntu][install_ubuntu]**
 
 If you already fulfilled all dependencies, you may download source code and launch it:
 ```sh
