@@ -28,9 +28,9 @@ PyGWA has a large list of dependencies, including PyQt5 GUI libraries and scient
 - [Python 2.7][python2]
 - py: [PyQt 5][pyqt5] (5.5)
 - py: [pyqtgraph][pyqtgraph]
-    - version: branch *devel*, commit *fd7644345883d1a5d484c3fe4abcbf06f5c3c3b0*
+    - version: branch *devel*, commit *9d64b269d57c84faa00ecd92474ca67eb45e6094*
 - py: [scipy][scipy] (>=0.17.0)
-- py: [numpy][numpy]
+- py: [numpy][numpy] (>=1.10.4)
 - py: [pandas][pandas] (>= 0.17.0)
 - py: [matplotlib][mpl] (>= 1.5.0)
 - py: [seaborn][seaborn]
