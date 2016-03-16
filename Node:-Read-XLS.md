@@ -16,11 +16,11 @@ Node is able to read Excel spreadsheets (*.xls, *.xlsx) into program. It is sugg
 ### Background
 Internally the [pandas.read_excel()][url:read_excel] function is used for processing.
 
-### Node Input
-*\<emty\>  (no input)*
+### Input terminals
+***\<emty\>  (no input)***
 
-### Node Output
-*\<pandas.DataFrame\> object*
+### Output terminals
+***output:*** *\<pandas.DataFrame\> object*
 
 ### UI description
 The description of most of the parameters is omitted (refer to original function's documentation [here][url:read_excel]).
