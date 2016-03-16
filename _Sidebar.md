@@ -25,6 +25,7 @@
 * [[Input/Output]]
   * [[Read CSV|Node: Read CSV]]
   * [[Read XLS|Node: Read XLS]]
+  * [[Write XLS|Node: Write XLS]]
   * [[detectPeaks|Node: detectPeaks]]
   * [[interpolateDF|Node: interpolateDF]]
 * Advanced
