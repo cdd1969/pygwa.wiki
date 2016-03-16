@@ -1,4 +1,4 @@
-# Node <Read XLS>
+# Node: Read XLS
 Node is able to read Excel spreadsheets (*.xls, *.xlsx) into program. It is suggested to follow spreadsheet [formatting rules](#basic-usage) to minimize the usage of node ui parameters.
 
 ---
@@ -6,7 +6,7 @@ Node is able to read Excel spreadsheets (*.xls, *.xlsx) into program. It is sugg
 ### Basic Usage
 1. Prepare spreadsheet (place data into columns and let the upper row be the column labels)
 2. Select spreadsheet file by clicking *Select File* in node ui
-3. Load spreadsheet by clicking on 'Load File' button
+3. Load spreadsheet by clicking on *Load File* button
 4. Hover mouse on the node's *output* terminal, to check if data has been loaded correctly
 
 
