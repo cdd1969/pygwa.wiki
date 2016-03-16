@@ -22,8 +22,8 @@
 
 **Node Library**
 
-* [[Default Nodes]]
-  * [[readCSV|Node: readCSV]]
+* [[Input/Output]]
+  * [[Read CSV|Node: Read CSV]]
   * [[detectPeaks|Node: detectPeaks]]
   * [[interpolateDF|Node: interpolateDF]]
 * Advanced
