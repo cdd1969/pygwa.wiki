@@ -1,4 +1,4 @@
-# Node \<readCSV\>
+# Node \<Read CSV\>
 Node is able to read CSV datasets into the memory. The input ASCII file must contain column-based data separated wtih some specific symbol (usually with ';' or ','). This file also usually contains a header row, with column names.
 
 ---
