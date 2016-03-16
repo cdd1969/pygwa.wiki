@@ -1,4 +1,7 @@
 # Node: Read CSV
+
+***NOTE: This node is deprecated, it is recommended to use node [Read XLS][url:read_xls]***
+
 Node is able to read CSV datasets into the memory. The input ASCII file must contain column-based data separated wtih some specific symbol (usually with ';' or ','). This file also usually contains a header row, with column names.
 
 ---
@@ -31,3 +34,4 @@ The description of the majority of ui-parameters is omitted (referred to origina
 [url:pandas]: <http://pandas.pydata.org/>
 [url:read_csv]: <http://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_csv.html#pandas-read-csv>
 [url:strptime]: <https://docs.python.org/2/library/datetime.html#strftime-strptime-behavior>
+[url:read_xls]: <https://github.com/cdd1969/pygwa/wiki/Node%3A-Read-XLS>
