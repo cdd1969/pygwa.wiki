@@ -4,7 +4,10 @@ Node is able to read Excel spreadsheets (*.xls, *.xlsx) into program. It is sugg
 ---
 
 ### Basic Usage
-1. Prepare spreadsheet (place data into columns and let the upper row be the column labels)
+1. Prepare spreadsheet:
+   * place data into columns
+   * let the upper row be the column labels
+   * make sure to set datetime cell format on the datetime data (not text format)
 2. Select spreadsheet file by clicking *Select File* in node ui
 3. Load spreadsheet by clicking on *Load File* button
 4. Hover mouse on the node's *output* terminal, to check if data has been loaded correctly
