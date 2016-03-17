@@ -26,9 +26,18 @@
   * [[Read CSV|Node: Read CSV]]
   * [[Read XLS|Node: Read XLS]]
   * [[Write XLS|Node: Write XLS]]
+  * [[Generate Signal|Node: Generate Signal]]
 * Processing
   * [[Detect Peaks|Node: detectPeaks]]
   * [[Interpolate|Node: interpolateDF]]
+  * [[Diffusivity (Ferris)|Node: Diffusivity (Ferris)]]
+  * [[FFT|Node: FFT]]
+  * [[FFT|Node: FFT]]
+  * [[FFT|Node: FFT]]
+  * [[FFT|Node: FFT]]
+* Display
+* Table
+* Special
 * Advanced
   * [[Create Custom Node]]
   * [[Add Custom Node to Library]]
