@@ -21,23 +21,40 @@
 * [[9. Timelag|Tutorial 09: Calculate Timelag]]
 
 **Node Library**
-
 * Input/Output
   * [[Read CSV|Node: Read CSV]]
   * [[Read XLS|Node: Read XLS]]
   * [[Write XLS|Node: Write XLS]]
   * [[Generate Signal|Node: Generate Signal]]
 * Processing
-  * [[Detect Peaks|Node: detectPeaks]]
   * [[Interpolate|Node: interpolateDF]]
+  * [[Detect Peaks|Node: detectPeaks]]
+  * [[Match Peaks|Node: Match Peaks]]
+  * [[Tidal Efficiency|Node: Tidal Efficiency]]
+  * [[Time Lag|Node: Time Lag]]
   * [[Diffusivity (Ferris)|Node: Diffusivity (Ferris)]]
-  * [[FFT|Node: FFT]]
-  * [[FFT|Node: FFT]]
-  * [[FFT|Node: FFT]]
+  * [[Serfes Filter|Node: Serfes Filter]]
+  * [[Hydraulic Gradient|Node: Hydraulic Gradient]]
   * [[FFT|Node: FFT]]
 * Display
+  * [[Make Curve|Node: Make Curve]]
+  * [[Plot Histogram|Node: Plot Histogram]]
+  * [[Plot Overhead|Node: Plot Overhead]]
+  * Widgets
+    * [[Plot Curves|Node: Plot Curves]]
+    * [[Plot Scatter|Node: Plot Scatter]]
+    * [[Quick View|Node: Quick View]]
 * Table
+  * [[Join Columns|Node: Join Columns]]
+  * [[Select Date-Rows|Node: Select Date-Rows]]
+  * Operands
+    * [[Add|Node: Add]]
+    * [[Substract|Node: Substract]]
+    * [[Multiply|Node: Multiply]]
+    * [[Divide|Node: Divide]]
 * Special
+  * [[Pipe|Node: Pipe]]
+  * [[PythonEval|Node: PythonEval]]
 * Advanced
   * [[Create Custom Node]]
   * [[Add Custom Node to Library]]
