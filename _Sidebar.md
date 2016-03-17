@@ -22,12 +22,13 @@
 
 **Node Library**
 
-* [[Input/Output]]
+* Input/Output
   * [[Read CSV|Node: Read CSV]]
   * [[Read XLS|Node: Read XLS]]
   * [[Write XLS|Node: Write XLS]]
-  * [[detectPeaks|Node: detectPeaks]]
-  * [[interpolateDF|Node: interpolateDF]]
+* Processing
+  * [[Detect Peaks|Node: detectPeaks]]
+  * [[Interpolate|Node: interpolateDF]]
 * Advanced
   * [[Create Custom Node]]
   * [[Add Custom Node to Library]]
