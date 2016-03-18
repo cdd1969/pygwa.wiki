@@ -34,7 +34,6 @@ Table-View is a QTableView with a QAbstractTableModel generated out of pandas Da
 ***In:*** *\<pandas.DataFrame\> object*
 
 ### Output terminals
-***output:*** *\<pandas.DataFrame\> object*
 ***(no output)***
 
 
