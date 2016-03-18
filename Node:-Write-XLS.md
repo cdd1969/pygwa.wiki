@@ -12,10 +12,10 @@ Node is able to export data-table from program into Excel spreadsheets.
 Internally the [pandas.DataFrame.to_excel()][url:to_excel] method of a *DataFrame* object is used for processing.
 
 ### Input terminals
-***In:*** *\<pandas.DataFrame\> object*
+- ***In:*** *\<pandas.DataFrame\> object*
 
 ### Output terminals
-***(no output)***
+- ***(no output)***
 
 ### UI description
 See original function's documentation [here][url:to_excel]). Note that it is possible to manually pass parameters to `.to_excel()` method specifying them within node's ui *Additional parameters* text-box (params have to be written in python dictionary syntax)
