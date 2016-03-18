@@ -31,10 +31,10 @@ This node is the main tool that is used to display data-tables (as spreadsheet o
 Table-View is a QTableView with a QAbstractTableModel generated out of pandas DataFrame in terminal *In*. Plot - is a matplotlib figure, in which all numerical data-columns are plotted with [pandas.DataFrame.plot()][url:plot] method with default arguments.
 
 ### Input terminals
-***In:*** *\<pandas.DataFrame\> object*
+- ***In:*** *\<pandas.DataFrame\> object*
 
 ### Output terminals
-***(no output)***
+- ***(no output)***
 
 
 
