@@ -7,3 +7,10 @@ This is a helper node, that does not process data but simply transmits it furthe
 1. Find the table of interest.
 2. Pass table into node's terminal *In*.
 3. Now your table is placed in node's terminal *Out*, and it can be passed further.
+
+
+### Input terminals
+***In:*** *any object*
+
+### Output terminals
+***Out:*** *same as input*
