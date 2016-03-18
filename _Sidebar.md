@@ -49,7 +49,7 @@
   * [[Select Date-Rows|Node: Select Date-Rows]]
   * Operands
     * [[Add|Node: Add]]
-    * [[Substract|Node: Substract]]
+    * [[Subtract|Node: Subtract]]
     * [[Multiply|Node: Multiply]]
     * [[Divide|Node: Divide]]
 * Special
