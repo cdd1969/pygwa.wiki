@@ -16,14 +16,12 @@ This node has been taken from original pyqtgraph library and pumped with syntax 
 
 
 ### Input terminals
-***input:*** *anything*
-
-*add new terminal from context menu with RMB*
+- ***input:*** *anything*
+- *add new terminal from context menu with RMB*
 
 ### Output terminals
-***output:*** *anything*
-
-*add new terminal from context menu with RMB*
+- ***output:*** *anything*
+- *add new terminal from context menu with RMB*
 
 ### UI description
 A context menu is available with Right-Mouse-Click on a node within flowchart canvas
