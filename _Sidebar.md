@@ -55,6 +55,7 @@
 * Special
   * [[Pipe|Node: Pipe]]
   * [[PythonEval|Node: PythonEval]]
-* Advanced
+
+**Advanced**
   * [[Create Custom Node]]
   * [[Add Custom Node to Library]]
