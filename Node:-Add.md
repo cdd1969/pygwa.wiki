@@ -18,12 +18,11 @@ Node is able to add an arbitrary constant value to a whole column, or sum two co
 A pandas.DataFrame in `A` is copied with [pandas.DataFrame.copy(deep=False)][url:copy] method. Afterwards a column from DataFrame in `B` or a constant value is added.
 
 ### Input terminals
-***A:*** *\<pandas.DataFrame\>*
-
-***B:*** *\<pandas.DataFrame\>*
+- ***A:*** *\<pandas.DataFrame\>*
+- ***B:*** *\<pandas.DataFrame\>*
 
 ### Output terminals
-***Out:*** *\<pandas.DataFrame\>*
+- ***Out:*** *\<pandas.DataFrame\>*
 
 ### UI description
 
