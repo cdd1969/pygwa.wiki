@@ -10,7 +10,7 @@ This is a helper node, that does not process data but simply transmits it furthe
 
 
 ### Input terminals
-***In:*** *any object*
+- ***In:*** *any object*
 
 ### Output terminals
-***Out:*** *same as input*
+- ***Out:*** *same as input*
