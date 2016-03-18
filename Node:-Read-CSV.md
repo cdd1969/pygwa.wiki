@@ -9,10 +9,10 @@ Node is able to read CSV datasets into the memory. The input ASCII file must con
 Internally the [pandas][url:pandas] module is used for processing, namely the function [pandas.read_csv()][url:read_csv]. Basically, this node is the GUI to the mentioned function. Most of the `read_csv()` optional arguments are available with similar names within the node's ui. You may also pass non-described parameters via text-box *Manual parameters*.
 
 ### Input terminals
-***(no input)***
+- ***(no input)***
 
 ### Output terminals
-***Out:*** *\<pandas.DataFrame\> object*
+- ***Out:*** *\<pandas.DataFrame\> object*
 
 ### UI description
 The description of the majority of ui-parameters is omitted (referred to original function's documentation [here][url:read_csv]). Below follows the descrption of parameters
