@@ -37,4 +37,19 @@ Table-View is a QTableView with a QAbstractTableModel generated out of pandas Da
 ***output:*** *\<pandas.DataFrame\> object*
 ***(no output)***
 
+
+
+### UI description
+
+
+| **UI Name**             | **UI Type**         | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+|-------------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|
+| *column label*             | Checkbox + String          |   Whenever a valid input reaches node's terminal *In*, a list with columns labels is generated in the node's UI. Checkbox allows to (de-)select desired columns. After checkbox follows string with formatted as `"COLUMN_LABEL ;; dtype <COLUMN_DATA_TYPE>"` where *COLUMN_LABEL* is a string with column label (header) and *COLUMN_DATA_TYPE* is datatype of the data stored in column (e.g. *int*, *float64*, *bool*, *unicode*, *datetime64[ns]*). **NOTE:** a common pitfall will include loading data with wrong data-type , e.g. *string* instead of *datetime*/*float*                                                                                                                                                                                                                                                                                                               |
+| *View Table*             | Pushbutton          |   Hit this button to open new window and display data-table as spreadsheet.                                                                                                                                                                                                                                                                                                                  |
+| *View Plot*             | Pushbutton          |  Hit this button to generate line-plot of selected columns.                                                                                                                                                                                                                                                                                                                  |
+
+
+
+
 [url:plot]: <http://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.plot.html>
