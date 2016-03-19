@@ -1,5 +1,5 @@
 # Node: Plot Curves
-This node is the main tool for visualization of timeseries. 
+This node is the main tool for visualization of timeseries. Timeseries curves can be generated with [Make Curve][url:make_curve] node.
 
 ---
 
