@@ -11,9 +11,12 @@ This node is the main tool that is used to display data-tables (as spreadsheet o
 4. **View data-table as spreadsheet**
   * Click on *View Table* button.
   * A window pops up.
+
 5. **View data-table as line-plots.**
   * Click on *View Plot*.
-  * A window pops up where selected columns with numerical data are plotted against row index (y-axis -- data, x-axis -- row index).
+  * [Check/Uncheck] the column name with datetime if you [want/do not want] to plot with datetime as x-axis. If unchecked - x-axis is considered to be row indexes of the table.
+  * A window pops up where selected columns with numerical data are plotted.
+
 6. **Copy arbitrary selection from table to clipboard**
   * Open table-view (step 4).
   * Select cells of interest.
