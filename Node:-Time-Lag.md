@@ -1,5 +1,5 @@
 # Node: Time Lag
-Calculate time lag value based on method of [Erskine 1991][url:erskine].
+Calculate time lag value based on the method of [Erskine 1991][url:erskine].
 
 ---
 
