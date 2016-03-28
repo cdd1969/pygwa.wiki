@@ -1,5 +1,7 @@
 # Node: Serfes Filter
+
 Apply [Serfes filter][url:serfes] (estimation of a mean value of 72 hours measurements) to a hydrograph.
+
 ---
 
 ### Basic Usage
