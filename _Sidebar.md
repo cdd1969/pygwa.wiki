@@ -28,7 +28,7 @@
   * [[Generate Signal|Node: Generate Signal]]
 * Processing
   * [[Interpolate|Node: interpolateDF]]
-  * [[Detect Peaks|Node: detectPeaks]]
+  * [[Detect Peaks|Node: Detect Peaks]]
   * [[Match Peaks|Node: Match Peaks]]
   * [[Tidal Efficiency|Node: Tidal Efficiency]]
   * [[Time Lag|Node: Time Lag]]
