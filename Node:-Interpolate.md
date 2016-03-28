@@ -17,11 +17,11 @@ The processing is based on `createInterpolationRanges()` and `applyInterpolation
 
 Whenever a parameter in the GUI is changed, the interpolation routine is executed.
 
-### Node Input
-- Terminal ***In***: *\<pandas.DataFrame\>*  - data to be interpolated
+### Input Terminals
+- ***In***: *\<pandas.DataFrame\>*  - data to be interpolated
 
-### Node Output
-- Terminal ***Out***: *\<pandas.DataFrame\>* - data with interpolated values
+### Output Terminals
+- ***Out***: *\<pandas.DataFrame\>* - data with interpolated values
 
 
 ### UI description
