@@ -42,4 +42,4 @@ The [Devlin 2003][url:devlin]  method is applied to a multiwell system to calcul
 | *Calculate all timesteps*             | Pushbutton          |   Calculate gradient for each timestep and place result in the terminal `All`.                                                                                                                                                                                                                                                                                                                  |
 
 
-[url:devlin]: <https://scholar.google.com/scholar?q=A+spreadsheet+method+of+estimating+best%E2%80%90fit+hydraulic+gradients+using+head+data+from+multiple+wells&btnG=&hl=ru&as_sdt=0%2C5>
+[url:devlin]: <https://scholar.google.com/scholar?q=A+spreadsheet+method+of+estimating+best%E2%80%90fit+hydraulic+gradients+using+head+data+from+multiple+wells&btnG=&hl=en&as_sdt=0%2C5>
