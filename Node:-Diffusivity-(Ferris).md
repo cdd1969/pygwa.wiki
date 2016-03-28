@@ -35,8 +35,8 @@ Tidal method is used to calculate aquifer's diffusivity based on model of [Ferri
 | *Time Lag*             | SpinBox          |  Value of the time lag.
 | *Set \`tlag\` manually*             | CheckBox          |  If checked - will read value from parameter `Time Lag`, if not - will use value from terminal `tlag`.
 | ***Calculated Diffusivity***             |    Group       |
-| *Diffusivity (E)*             | Read Only          |  Calculated value of the aquifer's diffusivity in [m**2/s](based on tidal efficiency).
-| *Diffusivity (tlag)*             | Read Only          |  Calculated value of the aquifer's diffusivity in [m**2/s](based on time lag).     
+| *Diffusivity (E)*             | Read Only          |  Calculated value of the aquifer's diffusivity in \[m**2/s\](based on tidal efficiency).
+| *Diffusivity (tlag)*             | Read Only          |  Calculated value of the aquifer's diffusivity in \[m**2/s\](based on time lag).     
 
 
 [url:erskine]: <https://scholar.google.com/scholar?
