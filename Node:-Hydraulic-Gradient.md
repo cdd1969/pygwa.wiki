@@ -24,9 +24,11 @@ The [Devlin 2003][url:devlin]  method is applied to a multiwell system to calcul
 - ***All:*** *\<pandas.DataFrame\> object* - table with gradient magnitude and direction for each timestep.
 
 ### Input
-
+Table in the terminal `coord` must have specific format. The row indexes must be strings with same names as the corresponding column names in the table in the terminal `data`. See scheme below.
+![example of the tables `coords` and `data`](https://cloud.githubusercontent.com/assets/14345411/14092383/b9b3abbe-f546-11e5-86cf-df656f7b5218.png)
 
 ### Output
+Table in the terminal `All` has three columns: "Datetime", "direction" and "gradient". The second and third columns give a true bearing (angle in a clockwise direction from north) and the magnitude of the calculated gradient respectively.
 
 ### UI description
 
