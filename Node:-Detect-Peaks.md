@@ -1,4 +1,4 @@
-# Node \<detectPeaks\>
+# Node Detect Peaks
 Node is able to find local peaks (minima/maxima) of a signal (1D-array).
 
 ---
