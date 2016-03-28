@@ -1,41 +1,56 @@
 # Node: Match Peaks
-Node is able match two sets of peaks together based on *closest time* criteria.
+
+Node is able to match two sets of peaks (a set of peaks can be generated with node [Detect Peaks][node: Detect Peaks]), based on closest time criteria. This can be useful, when original time-series do not start at the same time.
 
 ---
+
+### Basic Usage
+1. Create set of WATER detected peaks with the node [Detect Peaks][node: Detect Peaks]. Pass it to terminal `W_peaks`
+1. Create set of GROUNDWATER detected peaks with the node [Detect Peaks][node: Detect Peaks]. Pass it to terminal `GW_peaks`
+3. Select datetime column in `Match Column`, based on which peaks will be matched.
+4. Make sure that all peaks are matched in `MATCHED/PEAKS`.
+4. Select column with datetime in `datetime`
+5. Set in `order` the number of points on each side of an extrema value to use for the comparison when detecting peaks (see documentation for parameter *order* [here][url:argrelextrema])
+6. OPTIONALLY. Plausibility check.
+  1. Set the awaited time-period between two neighbor minima/maxima peaks (i.e. 12.42 hours) in `T`
+  2. Set in `hMargin` the number of hours used for correction of `T`.
+  3. Hit the `Plot` button to view results
+
+
 ### Background
-For processing data, this Node uses the function *lib/functions/detectpeaks.detectPeaks*, that is based on [scipy.signal.argrelextrema()][url:argrelextrema]. Minima and maxima peak indices are estimated separately as follows (with predefined comparators):
-- maxima peak indices: `argrelextrema(signal, np.greater_equal, **kwargs)`
-- minima peak indices: `argrelextrema(signal, np.less_equal, **kwargs)`
-
-Afterwards, data corresponding to these indices is taken from input signal-array. The usage of `np.greater_equal` and `np.less_equal` comparator functions implies, that a peak-interval can appear in the output (see examples). The Node's backend-function can take care of these "peak-intervals" or "peak-regions" as well.
 
 
-### Node Input
-- Terminal ***In***: *\<numpy.ndarray\>*  - input signal (1-Dimensional)
+### Input terminals
+- ***W_peaks:*** *\<pandas.DataFrame\> object* (can be generated with node [Detect Peaks][node: Detect Peaks])
+- ***GW_peaks:*** *\<pandas.DataFrame\> object* (can be generated with node [Detect Peaks][node: Detect Peaks])
+### Output terminals
+- ***matched:*** *\<pandas.DataFrame\> object*
 
-### Node Output
-###### Split=False: minima and maxima joined
-- Terminal ***val***: *\<numpy.ndarray\>* - values of all peaks
-- Terminal ***ind***: *\<numpy.ndarray\>* - indices of all peaks
+### Output
 
-###### Split=True: minima and maxima separately
-- Terminal ***val:min***: *\<numpy.ndarray\>* - values of minima peaks
-- Terminal ***ind:min***: *\<numpy.ndarray\>* - indices of minima peaks
-- Terminal ***val:max***: *\<numpy.ndarray\>* - values of maxima peaks
-- Terminal ***ind:max***: *\<numpy.ndarray\>* - indices of maxima peaks
+The output table in terminal `matched` gives information about matched peaks of two sets:
+- ***ind_min***: index of the detected minima peak within the original data array
+- ***ind_max***: index of the detected maxima peak within the original data array
+- ***time_min***: datetime of the detected minima peak
+- ***time_max***: datetime of the detected maxima peak
+- ***val_min***: value of the detected minima peak
+- ***val_max***: value of the detected maxima peak
+- ***time_diff***: time difference between minima and maxima peaks in a current tidal cycle
+- ***tidal_range***: difference between **val_min** and **val_max** in a current tidal cycle
+- ***check***: True/False shows whether the plausibility check was successful for a current row
+
 
 ### UI description
 
 
 | **UI Name**             | **UI Type**         | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |-------------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|
-| *order*             | SpinBox          |   How many points on each side to use for the comparison to consider `comparator(n, n+x)` to be `True`. This parameter will be passed to [scipy.signal.argrelextrema()][url:argrelextrema] as optional argument *order*.                                                                                                                                                                                                                                                                                                                  |
-| *mode*             | ComboBox          |   How the edges of the vector are treated. 'wrap' (wrap around) or 'clip' (treat overflow as the same as the last (or first) element). This parameter will be passed to [scipy.signal.argrelextrema()][url:argrelextrema] as optional argument *mode*.                                                                                                                                                                                                                                                                                                                  |
-| *split*             | CheckBox          |  This parameters defines the output terminals. If *split* is checked -- the minima and maxima peaks will be treated separately, and the Node has 4 output terminals. If *split* is unchecked (default) -- the minima and maxima peaks are joined into single array, and the Node has 2 output terminals. This may be usefull when you need to further process maxima and minima with different methods.                                                                                                                                                                                                                                                                                                                  |
-| *removeRegions*             | CheckBox          |  If *removeRegions* is checked (default) -- the Node will apply function *removeRegions()* (from module *lib/functions/detectpeaks.py*) to the output arrays before they are returned. If *removeRegions* is unchecked -- will return arrays directly. The phenomena of these "peak-regions" is shown in examples below.                                                                                                                                                                                                                                                                                                                  
-### Example
+| *Match Option*             | ComboBox          |   The method that will be used for matching.                                                                                                                                                                                                                                                                                                                  |
+| ***Closes Time***             |           |                                                                                                                                                                                                                                                                                                                  
+| *Match Column*             | ComboBox          |  Datetime column, based on which the matching will be performed.
+| *side*             | ComboBox          |  Determines the relative position of the groundwater peak (from `GW_peaks`) peak to the given water peak (from `W_peaks`) during the matching procedure.<ul><li>right (>=t) - groundwater-peak will be searched after or at the time of water-peak</li><li>right (>t) - groundwater-peak will be searched strictly after the time of water-peak</li><li>left (<=t) - groundwater-peak will be searched before or at the time of water-peak</li><li>left (\<t) - groundwater-peak will be searched strictly before the time of water-peak</li><li>both - groundwater-peak will be searched before or after the time of water-peak</li></ul>
+| *use_window*             | Checkbox          |  Flag to use specific time-window as a match parameter for groundwater peak.For example, with enabling this parameter and setting `window=2` you may match groundwater-peaks that occurred within 2 hours time-window of given water-peaks datetimes. In other words with **t** being the datetime of water-peak the groundwater peak will be searched within region **[t-window; t+window]**.
+| *window*             | Spinbox          |  Number of hours of time-window. For example, with enabling `use_window` parameter and setting `window=2` you may match groundwater-peaks that occurred within 2 hours time-window of given water-peaks datetimes. In other words with **t** being the datetime of water-peak the groundwater peak will be searched within region **[t-window; t+window]**.
+| *MATCHED/PEAKS*             | ReadOnly          |  This field shows how many peaks were successfully matched. The first value before slash is the number of matched peaks, and the value after slash is the total number of peaks.
 
-For working example , see tutorial Flowchart: *examples/detectpeaks.fc*. You can also execute the stand-alone module *lib/functions/detectpeaks.py*, which contains an example of how to use the `detectPeaks()` function, and shows the example of "peak-regions" phenomena.
-
-[url:argrelextrema]: <http://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.argrelextrema.html#scipy.signal.argrelextrema>
+[node: Detect Peaks]: <https://github.com/cdd1969/pygwa/wiki/Node%3A-Detect-Peaks>
