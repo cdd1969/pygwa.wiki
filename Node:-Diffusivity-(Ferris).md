@@ -22,6 +22,7 @@ Tidal method is used to calculate aquifer's diffusivity based on model of [Ferri
 ### Output terminals
 - ***D (tlag):*** *\<float\>* - value of diffusivity in [m**2/s] calculated from time lag.
 - ***D (E):*** *\<float\>* - value of diffusivity in [m**2/s] calculated from tidal efficiency.
+
 ### UI description
 
 | **UI Name**             | **UI Type**         | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
