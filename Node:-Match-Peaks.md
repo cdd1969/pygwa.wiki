@@ -23,6 +23,7 @@ Script processes table in `W_peaks` row-wise and for each row matches a peak bas
 ### Input terminals
 - ***W_peaks:*** *\<pandas.DataFrame\> object* (can be generated with node [Detect Peaks][node: Detect Peaks])
 - ***GW_peaks:*** *\<pandas.DataFrame\> object* (can be generated with node [Detect Peaks][node: Detect Peaks])
+
 ### Output terminals
 - ***matched:*** *\<pandas.DataFrame\> object*
 
