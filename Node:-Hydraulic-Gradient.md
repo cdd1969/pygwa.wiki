@@ -1,0 +1,45 @@
+# Node: Hydraulic Gradient
+
+Calculate mean hydraulic gradient in a multiwell system based on [Devlin 2003][url:devlin] method.
+
+---
+
+### Basic Usage
+1. Pass table with hydrographs into node's terminal `data`
+2. Pass table with well coordinates into node's terminal `coord` (see the format of this table below)
+3. Select column with datetime in `Datetime`
+4. Set specific timestep (YYYY-MM-DD HH:MM:SS) in  `Timestep` to calculate gradient at a specific timestep (see results in `Gradient`, `Direction`)...
+5. or click on the button `Calculate all timesteps` and access the result in terminal `All`
+
+
+### Background
+The [Devlin 2003][url:devlin]  method is applied to a multiwell system to calculate mean gradient. See module `lib.functions.devlin2003` for details.
+
+### Input terminals
+- ***data:*** *\<pandas.DataFrame\> object* - table with the hydrograph data
+- ***coord:*** *\<pandas.DataFrame\> object* - table with coordinates of the wells (see format below)
+
+### Output terminals
+- ***this:*** *\<pandas.DataFrame\> object* - table with x,y coordinates of wells and z-values picked from the selected timestep.
+- ***All:*** *\<pandas.DataFrame\> object* - table with gradient magnitude and direction for each timestep.
+
+### Input
+
+
+### Output
+
+### UI description
+
+| **UI Name**             | **UI Type**         | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+|-------------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ***Well X/Y coordinates***             | Group          |                                                                                                                                                                                                                                                          |
+| *x*             | ComboBox          |   Column name with x coordinates of the wells in a table in terminal `coords`.                                                                                                                                                                                                                                                                                                                  |
+| *y*             | ComboBox          |   Column name with y coordinates of the wells in a table in terminal `coords`.                                                                                                                                                                                                                                                                                                                  |
+| *Datetime*             | ComboBox          |   Column name with datetime data in a table in terminal `data`.                                                                                                                                                                                                                                                                                                                  |
+| *Timestep*             | LineEdit          |   Timestep in format `YYYY-MM-DD HH:MM:SS` to calculate gradient at a single moment.                                                                                                                                                                                                                                                                                                                  |
+| *Gradient*             | Read Only          |   Calculated gradient magnitude at a timestep given in `Timestep`                                                                                                                                                                                                                                                                                                                  |
+| *Gradient*             | Read Only          |   Calculated gradient direction (true bearing) at a timestep given in `Timestep`                                                                                                                                                                                                                                                                                                                  |
+| *Calculate all timesteps*             | Pushbutton          |   Calculate gradient for each timestep and place result in the terminal `All`.                                                                                                                                                                                                                                                                                                                  |
+
+
+[url:devlin]: <https://scholar.google.com/scholar?q=A+spreadsheet+method+of+estimating+best%E2%80%90fit+hydraulic+gradients+using+head+data+from+multiple+wells&btnG=&hl=ru&as_sdt=0%2C5>
