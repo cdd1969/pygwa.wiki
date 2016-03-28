@@ -1,4 +1,4 @@
-# Node \<interpolateDF\>
+# Node: Interpolate
 Node can interpolate missing data in *pandas.DataFrame* column-wise.
 
 ---
