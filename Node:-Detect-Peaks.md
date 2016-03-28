@@ -1,41 +1,69 @@
 # Node Detect Peaks
-Node is able to find local peaks (minima/maxima) of a signal (1D-array).
+
+Node is able to find local peaks (minima/maxima) of a time-series. Additionally can perform plausibility check of detected peaks by measuring time between them. Detected peaks can be quickly visualized.
 
 ---
+
+### Basic Usage
+1. Find a table, which has at least two columns: with signal data (floats) and with datetime
+2. Pass table into node's terminal `In`
+3. Select column with data in `data`
+4. Select column with datetime in `datetime`
+5. Set in `order` the number of points on each side of an extrema value to use for the comparison when detecting peaks (see documentation for parameter *order* [here][url:argrelextrema])
+6. OPTIONALLY. Plausibility check.
+  1. Set the awaited time-period between two neighbor minima/maxima peaks (i.e. 12.42 hours) in `T`
+  2. Set in `hMargin` the number of hours used for correction of `T`.
+  3. Hit the `Plot` button to view results
+
+
 ### Background
-For processing data, this Node uses the function *lib/functions/detectpeaks.detectPeaks*, that is based on [scipy.signal.argrelextrema()][url:argrelextrema]. Minima and maxima peak indices are estimated separately as follows (with predefined comparators):
+For processing data, this node uses the function [scipy.signal.argrelextrema()][url:argrelextrema]. Minima and maxima peak indices are estimated separately as follows (with predefined comparators):
 - maxima peak indices: `argrelextrema(signal, np.greater_equal, **kwargs)`
 - minima peak indices: `argrelextrema(signal, np.less_equal, **kwargs)`
 
-Afterwards, data corresponding to these indices is taken from input signal-array. The usage of `np.greater_equal` and `np.less_equal` comparator functions implies, that a peak-interval can appear in the output (see examples). The Node's backend-function can take care of these "peak-intervals" or "peak-regions" as well.
+Afterwards, data corresponding to these indices is taken from input data-array.
 
 
-### Node Input
-- Terminal ***In***: *\<numpy.ndarray\>*  - input signal (1-Dimensional)
+### Input terminals
+- ***In:*** *\<pandas.DataFrame\> object*
 
-### Node Output
-###### Split=False: minima and maxima joined
-- Terminal ***val***: *\<numpy.ndarray\>* - values of all peaks
-- Terminal ***ind***: *\<numpy.ndarray\>* - indices of all peaks
+### Output terminals
+- ***peaks:*** *\<pandas.DataFrame\> object*
 
-###### Split=True: minima and maxima separately
-- Terminal ***val:min***: *\<numpy.ndarray\>* - values of minima peaks
-- Terminal ***ind:min***: *\<numpy.ndarray\>* - indices of minima peaks
-- Terminal ***val:max***: *\<numpy.ndarray\>* - values of maxima peaks
-- Terminal ***ind:max***: *\<numpy.ndarray\>* - indices of maxima peaks
+### Output
+
+The output table in terminal `peaks` gives information of a detected peaks row-wise and has following columns:
+- ***N***: index of a tidal cycle (both minima+maxima peaks)
+- ***ind_min***: index of the detected minima peak within the original data array
+- ***ind_max***: index of the detected maxima peak within the original data array
+- ***time_min***: datetime of the detected minima peak
+- ***time_max***: datetime of the detected maxima peak
+- ***val_min***: value of the detected minima peak
+- ***val_max***: value of the detected maxima peak
+- ***time_diff***: time difference between minima and maxima peaks in a current tidal cycle
+- ***tidal_range***: difference between **val_min** and **val_max** in a current tidal cycle
+- ***check***: True/False shows whether the plausibility check was successful for a current row
+
 
 ### UI description
 
 
 | **UI Name**             | **UI Type**         | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |-------------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|
-| *order*             | SpinBox          |   How many points on each side to use for the comparison to consider `comparator(n, n+x)` to be `True`. This parameter will be passed to [scipy.signal.argrelextrema()][url:argrelextrema] as optional argument *order*.                                                                                                                                                                                                                                                                                                                  |
+| *data*             | ComboBox          |   Column name with hydrograph data in table in `In`.                                                                                                                                                                                                                                                                                                                  |
+| *datetime*             | ComboBox          |   Column name with datetime in table in `In`.                                                                                                                                                                                                                                                                                                                  |
+| *Peak Detection Params*             |           |                                                                                                                                                                                                                                                                                                                   |
+| *order*             | SpinBox          |   How many points on each side of a point to use for the comparison to consider `comparator(n, n+x)` to be `True`. This parameter will be passed to [scipy.signal.argrelextrema()][url:argrelextrema] as optional argument *order*. For example if `order=20`, a peak will be found within a window of length of 1+20+20=41 data-points.                                                                                                                                                                                                                                                                                                                 |
 | *mode*             | ComboBox          |   How the edges of the vector are treated. 'wrap' (wrap around) or 'clip' (treat overflow as the same as the last (or first) element). This parameter will be passed to [scipy.signal.argrelextrema()][url:argrelextrema] as optional argument *mode*.                                                                                                                                                                                                                                                                                                                  |
-| *split*             | CheckBox          |  This parameters defines the output terminals. If *split* is checked -- the minima and maxima peaks will be treated separately, and the Node has 4 output terminals. If *split* is unchecked (default) -- the minima and maxima peaks are joined into single array, and the Node has 2 output terminals. This may be usefull when you need to further process maxima and minima with different methods.                                                                                                                                                                                                                                                                                                                  |
-| *removeRegions*             | CheckBox          |  If *removeRegions* is checked (default) -- the Node will apply function *removeRegions()* (from module *lib/functions/detectpeaks.py*) to the output arrays before they are returned. If *removeRegions* is unchecked -- will return arrays directly. The phenomena of these "peak-regions" is shown in examples below.                                                                                                                                                                                                                                                                                                                  
-### Example
+| *Plausibility Check Params*             |           |                                                                                                                                                                                                                                                                                                                   |
+| *T*             | TextEdit          |  `'None'` or awaited period of the signal in hours (e.g. 12.42 hours)
+|
+| *hMargin*             | Spinbox          |  Time-margin (in hours) to be used for comparison of real time difference *dt* between a min/max pair of detected peaks and the value in `T`. The plausibility check condition is `.5*T + hMargin <= dt <= .5*T + hMargin`.
+|
+| *Warnings*             | ReadOnly          |  Number of tidal cycles that did not pass the plausibility check. They can be visualized by clicking on `Plot` button.
+|
+| *Plot*             | Button          |  View the results.
+|
 
-For working example , see tutorial Flowchart: *examples/detectpeaks.fc*. You can also execute the stand-alone module *lib/functions/detectpeaks.py*, which contains an example of how to use the `detectPeaks()` function, and shows the example of "peak-regions" phenomena.
 
 [url:argrelextrema]: <http://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.argrelextrema.html#scipy.signal.argrelextrema>
