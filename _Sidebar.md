@@ -27,7 +27,7 @@
   * [[Write XLS|Node: Write XLS]]
   * [[Generate Signal|Node: Generate Signal]]
 * Processing
-  * [[Interpolate|Node: interpolateDF]]
+  * [[Interpolate|Node: Interpolate]]
   * [[Detect Peaks|Node: Detect Peaks]]
   * [[Match Peaks|Node: Match Peaks]]
   * [[Tidal Efficiency|Node: Tidal Efficiency]]
