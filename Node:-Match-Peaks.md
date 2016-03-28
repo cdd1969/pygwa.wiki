@@ -30,22 +30,8 @@ Script processes table in `W_peaks` row-wise and for each row matches a peak bas
 ### Output
 
 The output table in terminal `matched` gives information about matched peaks of two sets:
-- ***N***: information copied from table in `W_peaks`
-- ***ind_min***: information copied from table in `W_peaks`
-- ***ind_max***: information copied from table in `W_peaks`
-- ***time_min***: information copied from table in `W_peaks`
-- ***time_max***: information copied from table in `W_peaks`
-- ***val_min***: information copied from table in `W_peaks`
-- ***val_max***: information copied from table in `W_peaks`
-- ***tidal_range***: information copied from table in `W_peaks`
-- ***md_N***: info about a matched peak from table in `GW_peaks`
-- ***md_ind_min***: info about a matched peak from table in `GW_peaks`
-- ***md_ind_max***: info about a matched peak from table in `GW_peaks`
-- ***md_time_min***: info about a matched peak from table in `GW_peaks`
-- ***md_time_max***: info about a matched peak from table in `GW_peaks`
-- ***md_val_min***: info about a matched peak from table in `GW_peaks`
-- ***md_val_max***: info about a matched peak from table in `GW_peaks`
-- ***md_tidal_range***: info about a matched peak from table in `GW_peaks`
+- ***N, ind_min, ind_max, time_min, time_max, val_min, val_max, tidal_range***: information copied from table in terminal `W_peaks`.
+***md_N, md_ind_min, md_ind_max, md_time_min, md_time_max, md_val_min, md_val_max, md_tidal_range***: info about a matched peak picked from table in terminal `GW_peaks`
 
 
 ### UI description
