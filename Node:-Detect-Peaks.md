@@ -32,7 +32,7 @@ Afterwards, data corresponding to these indices is taken from input data-array.
 
 ### Output
 
-The output table in terminal `peaks` gives information of a detected peaks row-wise and has following columns:
+The output table in terminal `peaks` gives information about detected peaks row-wise and has following columns:
 - ***N***: index of a tidal cycle (both minima+maxima peaks)
 - ***ind_min***: index of the detected minima peak within the original data array
 - ***ind_max***: index of the detected maxima peak within the original data array
