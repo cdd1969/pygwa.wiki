@@ -57,13 +57,9 @@ The output table in terminal `peaks` gives information of a detected peaks row-w
 | *mode*             | ComboBox          |   How the edges of the vector are treated. 'wrap' (wrap around) or 'clip' (treat overflow as the same as the last (or first) element). This parameter will be passed to [scipy.signal.argrelextrema()][url:argrelextrema] as optional argument *mode*.                                                                                                                                                                                                                                                                                                                  |
 | ***Plausibility Check Params***             |           |                                                                                                                                                                                                                                                                                                                   |
 | *T*             | TextEdit          |  `'None'` or awaited period of the signal in hours (e.g. 12.42 hours)
-|
 | *hMargin*             | Spinbox          |  Time-margin (in hours) to be used for comparison of real time difference *dt* between a min/max pair of detected peaks and the value in `T`. The plausibility check condition is `.5*T + hMargin <= dt <= .5*T + hMargin`.
-|
 | *Warnings*             | ReadOnly          |  Number of tidal cycles that did not pass the plausibility check. They can be visualized by clicking on `Plot` button.
-|
 | *Plot*             | Button          |  View the results.
-|
 
 
 [url:argrelextrema]: <http://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.argrelextrema.html#scipy.signal.argrelextrema>
