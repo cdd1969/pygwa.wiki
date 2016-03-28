@@ -30,15 +30,22 @@ Script processes table in `W_peaks` row-wise and for each row matches a peak bas
 ### Output
 
 The output table in terminal `matched` gives information about matched peaks of two sets:
-- ***ind_min***: index of the detected minima peak within the original data array
-- ***ind_max***: index of the detected maxima peak within the original data array
-- ***time_min***: datetime of the detected minima peak
-- ***time_max***: datetime of the detected maxima peak
-- ***val_min***: value of the detected minima peak
-- ***val_max***: value of the detected maxima peak
-- ***time_diff***: time difference between minima and maxima peaks in a current tidal cycle
-- ***tidal_range***: difference between **val_min** and **val_max** in a current tidal cycle
-- ***check***: True/False shows whether the plausibility check was successful for a current row
+- ***N***: information copied from table in `W_peaks`
+- ***ind_min***: information copied from table in `W_peaks`
+- ***ind_max***: information copied from table in `W_peaks`
+- ***time_min***: information copied from table in `W_peaks`
+- ***time_max***: information copied from table in `W_peaks`
+- ***val_min***: information copied from table in `W_peaks`
+- ***val_max***: information copied from table in `W_peaks`
+- ***tidal_range***: information copied from table in `W_peaks`
+- ***md_N***: info about a matched peak from table in `GW_peaks`
+- ***md_ind_min***: info about a matched peak from table in `GW_peaks`
+- ***md_ind_max***: info about a matched peak from table in `GW_peaks`
+- ***md_time_min***: info about a matched peak from table in `GW_peaks`
+- ***md_time_max***: info about a matched peak from table in `GW_peaks`
+- ***md_val_min***: info about a matched peak from table in `GW_peaks`
+- ***md_val_max***: info about a matched peak from table in `GW_peaks`
+- ***md_tidal_range***: info about a matched peak from table in `GW_peaks`
 
 
 ### UI description
