@@ -11,11 +11,9 @@ Node can interpolate missing data (NaNs) in a given column of a table.
 6. Output is stored in terminal `Out`
 
 ### Background
-Node loads *pd.DataFrame* and creates an expandable sub-menu with parameters (in the UI controls) for each column of the table. Then the Node searches for `np.nan`(NaN) values. If *NaNs* are found, the so-called "missing-value-regions" (multiple NaN values and offset data values (referred further as "interpolationMargin") grouped together) are created to speed-up processing, by applying the interpolation-function only to these "regions" and not to the whole data-set. Finally the interpolation function is applied to the DataFrame column-wise with parameters specified in the GUI.
+Node loads *pd.DataFrame* and creates an expandable sub-menu with parameters (in the UI controls) for each column of the table. Then the Node searches for `np.nan`(NaN) values. If *NaNs* are found, the so-called "missing-value-regions" (multiple NaN values and offset data values (referred further as "interpolationMargin") grouped together) are created to speed-up processing, by applying the interpolation-function only to these "regions" and not to the whole data-set. Finally the interpolation function is applied to the DataFrame column-wise with parameters specified in the node's control UI.
 
 The processing is based on `createInterpolationRanges()` and `applyInterpolationBasedOnRanges()` functions from module ***/lib/functions/interpolate.py***. The actual data interpolation is performed with help of native [pandas.DataFrame.interpolate()][url:interpolate] method, with arguments gathered from GUI.
-
-Whenever a parameter in the GUI is changed, the interpolation routine is executed.
 
 ### Input Terminals
 - ***In***: *\<pandas.DataFrame\>*  - data to be interpolated
