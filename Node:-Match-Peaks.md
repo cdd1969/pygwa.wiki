@@ -21,8 +21,8 @@ Node is able to match two sets of peaks (a set of peaks can be generated with no
 Script processes table in `W_peaks` row-wise and for each row matches a peak based on selection criteria from table `GW_peaks`. Finally creates a table with matched information, which is available in terminal `matched`
 
 ### Input terminals
-- ***W_peaks:*** *\<pandas.DataFrame\> object* (can be generated with node [Detect Peaks][node: Detect Peaks])
-- ***GW_peaks:*** *\<pandas.DataFrame\> object* (can be generated with node [Detect Peaks][node: Detect Peaks])
+- ***W_peaks:*** *\<pandas.DataFrame\> object* - peaks detected in a water hydrograph (can be generated with node [Detect Peaks][node: Detect Peaks])
+- ***GW_peaks:*** *\<pandas.DataFrame\> object* - peaks detected in a groundwater hydrograph (can be generated with node [Detect Peaks][node: Detect Peaks])
 
 ### Output terminals
 - ***matched:*** *\<pandas.DataFrame\> object*
