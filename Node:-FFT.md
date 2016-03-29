@@ -26,6 +26,7 @@ Table in terminal `params` has special format. Each row describes a partial wave
 ``` py
 Y(t) = y0 + y_1(t) + y_2(t) + ... + y_n(t)
 ```
+![Explanation of the table `All`](https://cloud.githubusercontent.com/assets/14345411/14106442/6f4526aa-f5b1-11e5-8b79-ab25e8d89f19.png)
 
 ### UI description
 
