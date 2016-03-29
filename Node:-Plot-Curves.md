@@ -12,7 +12,7 @@ This node is the main tool for visualization of timeseries. Timeseries curves ca
 A [pyqtgraph.GraphicsLayoutWidget][url:graphics_widget] is configured with custom datetime x-axis. Note, that curves have [unix time][url:epoch] integers as x-values.
 
 ### Input terminals
-- ***Curves:*** *\<pyqtgraph.PlotDataItem\>*
+- ***Curves:*** *\<pyqtgraph.PlotDataItem\>* - curves that can be generated with [Make Curve][url:make_curve] node
 
 ### Output terminals
 - ***(no output)***
