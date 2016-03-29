@@ -9,6 +9,8 @@
 * [[Run PyGWA]]
 * [[User Interface]]
 * [[First steps]]
+* [[Cheatsheet]]
+
 
 **Tutorials**
 * [[1. Read Excel File|Tutorial 01: Read Excel File]]
