@@ -11,7 +11,7 @@ Generate an equation (with specific number of partial waves) of a signal based o
 5. Visualize results by clicking `Plot` button
 
 ### Background
-...
+See module `lib.functions.fourier`
 
 ### Input terminals
 - ***In:*** *\<pandas.DataFrame\> object* - table with the hydrograph data
