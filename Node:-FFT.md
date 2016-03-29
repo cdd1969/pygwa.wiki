@@ -17,7 +17,7 @@ Generate an equation of a multi-harmonic sinusoidal signal based on the Fast Fou
 - ***In:*** *\<pandas.DataFrame\> object* - table with the hydrograph data
 
 ### Output terminals
-- ***f(t):*** *\<function\> object* - a generated equation is wrapped into function y=f(t), that accepts time value (in seconds) as argument.It can be used directly with node [PythonEval][url:eval]
+- ***f(t):*** *\<function\> object* - a generated equation is wrapped into function y=f(t), that accepts time value (in seconds) as argument. This function `f` can be generated as `f = eval(code)` where `code` is the text in parameter `Generated Equation`. This function can be used directly with node [PythonEval][url:eval]
 - ***params:*** *\<pandas.DataFrame\> object* - table with the equation parameters
 
 ### UI description
