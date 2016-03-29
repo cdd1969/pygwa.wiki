@@ -21,13 +21,11 @@ Generate an equation (with specific number of partial waves) of a signal based o
 - ***params:*** *\<pandas.DataFrame\> object* - table with the equation parameters
 
 ### Output
-Table in terminal `params` has special format. Each row describes a partial wave with three parameters: amplitude `A`, angular velocity `omega` and phase shift `phi` (columns **"Amplitude [m]", "Angular Velocity [rad/s]" and "Phase shift [rad]"**). So the partial wave `y_i(t)` at row `i` is formed as `y_i(t)=A*cos(omega*t+phi)`. Note that the zero row has only amplitude value (both omega and phi are NaNs), meaning that this is not a partial wave but a constant value. So the final signal is formed as a superposition of a constant value and partial waves:
+Table in terminal `params` has special format. Each row describes a partial wave with three parameters: amplitude `A`, angular velocity `omega` and phase shift `phi` (columns **"Amplitude [m]", "Angular Velocity [rad/s]" and "Phase shift [rad]"**). So the partial wave `y_i(t)` at row `i` is formed as `y_i(t)=A*cos(omega*t+phi)`. Note that the zero row has only amplitude value (both omega and phi are NaNs), meaning that this is not a partial wave but a constant value. So the final signal `Y(t)` is formed as a superposition of a constant value `y0` and partial waves `y_i`:
 
 ``` py
 Y(t) = y0 + y_1(t) + y_2(t) + ... + y_n(t)
 ```
-where `y0` is the constant value (0 row in table) and `y_1, y_2 ...` are the partial waves described by rows 1, 2, ... respectively.
-
 
 ### UI description
 
