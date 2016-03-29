@@ -11,24 +11,9 @@ The GUI of PyGWA consist of 6 main parts:
 
 ## 1. Main Menu and the Toolbar <a name="i"></a>
 
-Main Menu contains following positions:
+The menu provides a set of functions that allow user to save and restore flowcharts. Flowcharts are saved into ASCII files  with *.fc* extension.
 
-* Menu
- * Flowchart
-    * New
-    * Save (<kbd>Ctrl</kbd>+<kbd>s</kbd>)
-    * Save As (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>s</kbd>)
-    * Load (<kbd>Ctrl</kbd>+<kbd>O</kbd>)
- * Library
-    * Add new Node
- * Quit (<kbd>Alt</kbd>+<kbd>F4</kbd>)
-* Help
-  * Documentation
-  * About
-
-The submenu *Menu > Flowchart* allows user to save and restore flowcharts. Flowcharts are saved into ASCII files  with *.fc* extension.
-
-The submenu *Menu > Library* gives controls over the existing node library. In future it is planned to add feature to upload custom-nodes directly via this menu. Currently not implemented.
+The submenu *Lib* gives controls over the existing node library. In future it is planned to add feature to upload custom-nodes directly via this menu. Currently not implemented.
 
 ## 2. Flowchart Canvas <a name="ii"></a>
 
