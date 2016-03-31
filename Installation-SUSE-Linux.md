@@ -78,12 +78,8 @@ sudo python setup.py install
 cd ..
 ```
 
-**10)** Finally download the *pygwa* repo and launch it!
-``` sh
-git clone --branch devel https://github.com/cdd1969/pygwa
-cd pygwa
-python pygwa.py
-```
+**10)** Finally download the *pygwa* repo and launch it as described in [[Install and Run PyGWA]]
+
 
 
 
