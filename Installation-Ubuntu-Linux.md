@@ -75,11 +75,7 @@ cd ..
 ```
 
 **10)** Finally download the *pygwa* repo and launch it!
-``` sh
-git clone --branch devel https://github.com/cdd1969/pygwa
-cd pygwa
-python pygwa.py
-```
+[[Install and Run PyGWA]]
 
 
 
