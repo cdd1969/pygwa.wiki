@@ -3,10 +3,10 @@
 * [[Terminology]]
 
 **Getting Started**
-* [[Installation]]
+* [[Install Dependencies]]
   * [[Ubuntu|Installation Ubuntu Linux]]
   * [[SUSE|Installation SUSE Linux]]
-* [[Run PyGWA]]
+* [[Install and Run PyGWA]]
 * [[User Interface]]
 * [[First steps]]
 * [[Cheatsheet]]
