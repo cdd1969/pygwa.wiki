@@ -15,20 +15,19 @@ PyGWA is a python-application that targets several problems in tidal-influenced 
 PyGWA was designed to solve some specific problems (see list below), but it can be easily extended with simple python scripts to meet user needs.
 
 Problems that PyGWA can handle:
-* plot so called "overheads"
-* determination of the Tidal Efficiency
-* determination of the Timelag
-* determination of the aquifer Diffusivity based on Ferris 1952 equations
-* estimation of mean water level based on Serfes 1991 approach
-* determination of the mean hydraulic gradient based on Devlin 2003 approach
-* generation of the groundwater signal based on different approaches (Ferris 1952, Xia et al 2007)
-* spectral analysis with Fast Fourier Transformations
-* quantitative analysis with histograms
-* interpolation of missing data
-* peak detection
-* data import/export
 
-
+- plot so called "overheads"
+- determination of the Tidal Efficiency
+- determination of the Timelag
+- determination of the aquifer Diffusivity based on Ferris 1952 equations
+- estimation of mean water level based on Serfes 1991 approach
+- determination of the mean hydraulic gradient based on Devlin 2003 approach
+- generation of the groundwater signal based on different approaches (Ferris 1952, Xia et al 2007)
+- spectral analysis with Fast Fourier Transformations
+- quantitative analysis with histograms
+- interpolation of missing data
+- peak detection
+- data import/export
 
 ## What Design Principles Underlie PyGWA?
 
