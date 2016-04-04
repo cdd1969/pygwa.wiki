@@ -42,6 +42,7 @@ Each of flowchart-nodes has a back- and front-end (see [Terminology](https://git
 User provides a data-input node and a processing node. When two nodes are connected, the data-flow occurs from the output terminal of one node to the input terminal of the other node. At the moment when the 2nd node receives data, it activates the processing script (back-end) and places the processed result to it's output terminal.
 
 Typical workflow will include:
+
 - add flowchart-nodes (input, process, output)
 - set data flow between nodes by connecting them
 - adjust nodes controls
