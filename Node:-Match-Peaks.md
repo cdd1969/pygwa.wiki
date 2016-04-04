@@ -47,5 +47,5 @@ The output table in terminal `matched` gives information about matched peaks of 
 | *window*             | Spinbox          |  Number of hours of time-window. For example, with enabling `use_window` parameter and setting `window=2` you may match groundwater-peaks that occurred within 2 hours time-window of given water-peaks datetimes. In other words with **t** being the datetime of water-peak the groundwater peak will be searched within region **[t-window; t+window]**.
 | *MATCHED/PEAKS*             | ReadOnly          |  This field shows how many peaks were successfully matched. The first value before slash is the number of matched peaks, and the value after slash is the total number of peaks.
 
-[node: Detect Peaks]: <Node:-Detect-Peaks.md>
+[node: Detect Peaks]: <Node%3A-Detect-Peaks.md>
 [node: Detect Peaks_output]: <https://github.com/cdd1969/pygwa/wiki/Node%3A-Detect-Peaks#output>
