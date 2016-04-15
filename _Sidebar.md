@@ -10,6 +10,7 @@
 * [[User Interface]]
 * [[First steps]]
 * [[Cheatsheet]]
+* [[FAQ]]
 
 
 **Tutorials**
