@@ -1,10 +1,12 @@
 # Welcome to the PyGWA wiki!
 
+Visit [https://github.com/cdd1969/pygwa/wiki](https://github.com/cdd1969/pygwa/wiki) for the newest version of the documentation
+
+---
 1. [What is PyGWA?](#what-is-pygwa)
 2. [What is PyGWA For?](#what-is-pygwa-for)
 3. [What Design Principles Underlie PyGWA?](#what-design-principles-underlie-pygwa)
 
------
 
 ## What is PyGWA?
 
