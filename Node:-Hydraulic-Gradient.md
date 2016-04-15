@@ -16,15 +16,15 @@ Calculate mean hydraulic gradient in a multiwell system based on [Devlin 2003][u
 The [Devlin 2003][url:devlin]  method is applied to a multiwell system to calculate mean gradient. See module `lib.functions.devlin2003` for details.
 
 ### Input terminals
-- ***data:*** *\<pandas.DataFrame\> object* - table with the hydrograph data
-- ***coord:*** *\<pandas.DataFrame\> object* - table with coordinates of the wells (see format below)
+- ***data:*** *\<pandas.DataFrame\> object* - table with the hydrograph data (SI units -- meters)
+- ***coord:*** *\<pandas.DataFrame\> object* - table with coordinates of the wells (see format below) (SI units -- meters)
 
 ### Output terminals
 - ***this:*** *\<pandas.DataFrame\> object* - table with x,y coordinates of wells and z-values picked from the selected timestep.
 - ***All:*** *\<pandas.DataFrame\> object* - table with gradient magnitude and direction for each timestep.
 
 ### Input
-Table in the terminal `coord` must have specific format. The row indexes must be strings with same names as the corresponding column names in the table in the terminal `data`. See scheme below.
+Units of both `coord` and `data` are -- meters. Table in the terminal `coord` must have specific format. The row indexes must be strings with same names as the corresponding column names in the table in the terminal `data`. See scheme below.
 ![example of the tables `coords` and `data`](https://cloud.githubusercontent.com/assets/14345411/14092383/b9b3abbe-f546-11e5-86cf-df656f7b5218.png)
 
 ### Output
