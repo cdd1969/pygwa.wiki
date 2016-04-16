@@ -10,7 +10,7 @@ Visit [https://github.com/cdd1969/pygwa/wiki](https://github.com/cdd1969/pygwa/w
 
 ## What is PyGWA?
 
-PyGWA is a python-application that targets several problems in tidal-influenced groundwater hydrograph analysis. PyGWA is based on the PyQtGraph library. The name PyGWA is an acronym for _**Py**thon **G**round**w**ater Hydrograph **A**nalizer_.
+PyGWA is a python-application with GUI that aims at solving several problems in an analysis of hydrographs of tidal-influenced groundwater. PyGWA is based on [PyQt5](https://www.riverbankcomputing.com/software/pyqt/download5) and [PyQtGraph](http://www.pyqtgraph.org/) libraries.
 
 ## What is PyGWA For?
 
