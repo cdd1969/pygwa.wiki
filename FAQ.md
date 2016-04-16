@@ -1,0 +1,8 @@
+#### 1. Lags when panning the flowchart's canvas. How can I get rid of them?
+For now, this problem is not solved. When the flowchart consist of many nodes and connections, lags occur during panning. Try decreasing number of nodes by breaking a single flowchart into couple of separate.
+
+#### 2. Delay occurs when I click on a node.
+When the node has a large table in one of it's terminals, the large pack of data is printed in the **Selected Node** sub-window. This printing is the source of lags. Try dettaching this sub-window (double click on it's name) and closing it.
+
+#### 3. I see red outline around one of the nodes. What is that?
+A node that is outlined with red experiences an error during the processing. Read an error message in the sub-window **Selected Node** and try to fix it (e.g. it could be a wrong parameter number).
