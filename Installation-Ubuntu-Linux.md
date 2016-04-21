@@ -18,13 +18,10 @@ sudo apt-get install libpng12-dev
 sudo apt-get install libfreetype6-dev
 ```
 
-**3)** And now scientific packages *numpy*, *scipy*, *matplolib*, *pandas*, *seaborn*.
+**3)** And now core scientific packages *numpy*, *scipy*.
 ``` sh
 sudo apt-get install python-numpy
 sudo apt-get install python-scipy
-sudo apt-get install python-matplotlib
-sudo apt-get install python-pandas
-sudo pip install seaborn
 ```
 
 **4)** Install additional python packages for processing Excel spreadsheets.
@@ -60,13 +57,19 @@ sudo make install
 cd ..
 ```
 
+**8)** Now after PyQt5 is here, install plotting packages *matplotlib*, *seaborn* and the analytical package *pandas* that is dependent on *matplotlib*
+``` sh
+sudo apt-get install python-matplotlib
+sudo pip install seaborn
+sudo apt-get install python-pandas
+```
 
-**8)** If you don't have *GIT* installed, now is the best time to do that.
+**9)** If you don't have *GIT* installed, now is the best time to do that.
 ``` sh
 sudo apt-get install git
 ```
 
-**9)** Install *pyqtgraph* gui library
+**10)** Install *pyqtgraph* gui library
 ``` sh
 git clone --branch develop https://github.com/pyqtgraph/pyqtgraph
 cd pyqtgraph
@@ -74,7 +77,7 @@ sudo python setup.py install
 cd ..
 ```
 
-**10)** Finally download the *pygwa* repo and launch it as described in [[Install and Run PyGWA]]
+**11)** Finally download the *pygwa* repo and launch it as described in [[Install and Run PyGWA]]
 
 
 
