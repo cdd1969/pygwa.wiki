@@ -60,8 +60,8 @@ cd ..
 **8)** Now after PyQt5 is here, install plotting packages *matplotlib*, *seaborn* and the analytical package *pandas* that is dependent on *matplotlib*
 ``` sh
 sudo apt-get install python-matplotlib
-sudo pip install seaborn
 sudo apt-get install python-pandas
+sudo pip install seaborn
 ```
 
 **9)** If you don't have *GIT* installed, now is the best time to do that.
