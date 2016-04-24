@@ -51,6 +51,7 @@
 * Table
   * [[Join Columns|Node: Join Columns]]
   * [[Select Date-Rows|Node: Select Date-Rows]]
+  * [[Drop NaNs]]
   * Operands
     * [[Add|Node: Add]]
     * [[Subtract|Node: Subtract]]
