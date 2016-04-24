@@ -8,4 +8,4 @@ When the node has a large table in one of it's terminals, the large pack of data
 A node that is outlined with red experiences an error during the processing. Read an error message in the sub-window **Selected Node** and try to fix it (e.g. it could be a wrong parameter number).
 
 #### 4. I have loaded the Excel spreadsheet successfully, but in a processing node I can not select column with "Datetime" -- datetime selection combobox is empty.
-This problem is due to the wrong format of the datetime column. Try to pass the data-set to the "QuickView" node. There you should see that the datetime-column has <str>, <unicode> or <object> datatype. Try changing column datatype to <datetime> in Excel and re-saving the spreadsheet.
+This problem is due to the wrong format of the datetime column. Try to pass the data-set to the "QuickView" node. There you should see that the datetime-column has \<str\>, \<unicode\> or \<object\> datatype. Try changing column datatype to \<datetime\> in Excel and re-saving the spreadsheet.
