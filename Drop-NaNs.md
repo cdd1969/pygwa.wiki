@@ -15,4 +15,4 @@ Node removes table-rows, in which at least one NaN value is detected.
 - ***In:*** *\<pandas.DataFrame\>, \<pandas.Series\>, \<numpy.ndarray\>, \<list\>*
 
 ### Output terminals
-- ***Out:*** *\<pandas.DataFrame\>*
+- ***Out:*** *same as input*
