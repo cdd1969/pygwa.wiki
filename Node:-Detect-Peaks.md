@@ -43,6 +43,7 @@ The output table in terminal `peaks` gives information about detected peaks row-
 - ***time_diff***: time difference between minima and maxima peaks in a current tidal cycle
 - ***tidal_range***: difference between **val_min** and **val_max** in a current tidal cycle
 - ***check***: True/False shows whether the plausibility check was successful for a current row
+- ***name***: name of the data-set's column that was processed
 
 
 ### UI description
