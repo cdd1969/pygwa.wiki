@@ -30,8 +30,8 @@ Script processes table in `W_peaks` row-wise and for each row matches a peak bas
 ### Output
 
 The output table in terminal `matched` gives information about matched peaks of two sets. It has following columns:
-- ***N, ind_min, ind_max, time_min, time_max, val_min, val_max, tidal_range***: information copied from table in terminal `W_peaks` (see explanation in node [Detect Peaks][node: Detect Peaks_output]).
-- ***md_N, md_ind_min, md_ind_max, md_time_min, md_time_max, md_val_min, md_val_max, md_tidal_range***: info about a matched peak picked from table in terminal `GW_peaks` (see explanation in node [Detect Peaks][node: Detect Peaks_output]).
+- ***N, ind_min, ind_max, time_min, time_max, val_min, val_max, tidal_range, name***: information copied from table in terminal `W_peaks` (see explanation in node [Detect Peaks][node: Detect Peaks_output]).
+- ***md_N, md_ind_min, md_ind_max, md_time_min, md_time_max, md_val_min, md_val_max, md_tidal_range, md_name***: info about a matched peak picked from table in terminal `GW_peaks` (see explanation in node [Detect Peaks][node: Detect Peaks_output]).
 
 
 ### UI description
