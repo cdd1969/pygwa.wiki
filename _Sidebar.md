@@ -29,8 +29,8 @@
   * [[Read CSV|Node: Read CSV]]
   * [[Read XLS|Node: Read XLS]]
   * [[Write XLS|Node: Write XLS]]
-  * [[Generate Signal|Node: Generate Signal]]
 * Processing
+  * [[Generate Signal|Node: Generate Signal]]
   * [[Interpolate|Node: Interpolate]]
   * [[Detect Peaks|Node: Detect Peaks]]
   * [[Match Peaks|Node: Match Peaks]]
