@@ -73,7 +73,12 @@ sudo pip install seaborn
 sudo zypper install git
 ```
 
-**10)** Install *pyqtgraph* gui library
+**10)** Install additional packages
+``` sh
+pip install python_log_indenter
+```
+
+**11)** Install *pyqtgraph* gui library
 ``` sh
 git clone --branch develop https://github.com/pyqtgraph/pyqtgraph
 cd pyqtgraph
