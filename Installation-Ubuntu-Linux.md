@@ -82,7 +82,7 @@ sudo python setup.py install
 cd ..
 ```
 
-**11)** Finally download the *pygwa* repo and launch it as described in [[Install and Run PyGWA]]
+**12)** Finally download the *pygwa* repo and launch it as described in [[Install and Run PyGWA]]
 
 
 
