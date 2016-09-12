@@ -13,7 +13,7 @@ Find Node ***Read XLS*** in Node Library by typing in search field.
 <a href="https://cloud.githubusercontent.com/assets/14345411/12705884/2848d324-c879-11e5-8f73-55081bd704f6.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705884/2848d324-c879-11e5-8f73-55081bd704f6.png" width="30%" ></a>
 
 ##### Step 3
-Now add the Node ***Read XLS*** to the flowchart canvas by drag'n'dropping the node's name to the black area. A graphical representation of the Node should appear on canvas (you can adjust zoom level by scrolling the mouse wheel). New Node has name "Read XLS.0". Note that the dock-widget *Node Controls* (bottom-left part of the window) now shows the name of the selected node (newly created nodes are automatically selected) and UI-controls of the "readXLS.0".
+Now add the Node ***Read XLS*** to the flowchart canvas by drag'n'dropping the node's name to the black area. A graphical representation of the Node should appear on canvas (you can adjust zoom level by scrolling the mouse wheel). New Node has name "Read XLS.0". Note that the dock-widget *Node Controls* (bottom-left part of the window) now shows the name of the selected node (newly created nodes are automatically selected) and UI-controls of the "Read XLS.0".
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12705886/284bb698-c879-11e5-9294-cc2bea479ae0.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705886/284bb698-c879-11e5-9294-cc2bea479ae0.png" width="30%" ></a>
 
