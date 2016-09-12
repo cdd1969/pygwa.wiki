@@ -1,6 +1,6 @@
 # Tutorial 02: Plot Timeseries
 
-It is always good to inspect the timeseries data visually for its plausability. Sometimes the measuring device fails causing NaN values or instant water-level change. Moreover it may be useful to compare timeseries by plotting them together (i.e. see the dumping effect of the aquifer for wells located further away from the shore line).
+It is always good to inspect the timeseries data visually for its plausibility. Sometimes the measuring device fails causing NaN values or an instantaneous water-level change. Moreover it may be useful to compare timeseries by plotting them together (e.g . see the dumping effect of the aquifer for wells located further away from the shore line).
 
 ##### Step 1
 Load the test data as described in the [first tutorial][tutorial01].
@@ -8,7 +8,7 @@ Load the test data as described in the [first tutorial][tutorial01].
 <a href="https://cloud.githubusercontent.com/assets/14345411/12719468/677348c8-c8f5-11e5-83e3-14c5ded285ad.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12719468/677348c8-c8f5-11e5-83e3-14c5ded285ad.png" width="30%" ></a>
 
 ##### Step 2 (method 1 - quick and dirty)
-Quick solution would be simply to select the node "QuickView.0" and click "View Plot" button. A new window pops up with all the selected data-columns plotted. Note, that the X-axis displays number of points and not the date-time. This method is not recommended, consider using *method 2* described below.
+Quick solution would be simply to use the node "Quick View.0". Select the data of interest and hit the "View Plot" button. For more details see node's [documentation][quick_view_documentation].
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12719467/67722e5c-c8f5-11e5-80a5-a8f525b6dc7c.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12719467/67722e5c-c8f5-11e5-80a5-a8f525b6dc7c.png" width="30%" ></a>
 
@@ -50,3 +50,4 @@ This plotting window has many features available with right-mouse-click. Additio
 
 
 [tutorial01]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-01:-Read-Excel-File>
+[quick_view_documentation]: <https://github.com/cdd1969/pygwa/wiki/Node%3A-Quick-View>
