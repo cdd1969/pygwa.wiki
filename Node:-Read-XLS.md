@@ -1,5 +1,5 @@
 # Node: Read XLS
-Node is able to read Excel spreadsheets (*.xls, *.xlsx) into program. It is suggested to follow spreadsheet [formatting rules](#basic-usage) to minimize the usage of node ui parameters.
+Node is able to load Excel spreadsheets (*.xls, *.xlsx) into program. It is suggested to follow spreadsheet [formatting rules](#basic-usage) to minimize the usage of node ui parameters.
 
 ---
 
