@@ -20,7 +20,7 @@ Add three nodes of type ***Make Curve*** to the canvas and connect them with nod
 ##### Step 3 (only in method 2)
 Now select the node "Make Curve.0" and select proper columns of loaded data in its controls. Select "Well_1" for *Y:signal* parameter and "Datetime" for *X:datetime*. Then click on the *color* to select the desired pallet. You may optionally rename the node name to "well1".
 
-Repeat this step to nodes "Make Curve.1" and "Make Curve.2", selecting "Well_2" and "River" respectively (see screenshots).
+Repeat this step to nodes "Make Curve.1" (renamed to "Well_2") and "Make Curve.2" (renamed to "River"). See screenshots below.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12719464/676f231a-c8f5-11e5-9453-e4486868630c.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12719464/676f231a-c8f5-11e5-9453-e4486868630c.png" width="30%" ></a>
 <a href="https://cloud.githubusercontent.com/assets/14345411/12719469/6774667c-c8f5-11e5-81eb-e98debe7cb2b.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12719469/6774667c-c8f5-11e5-81eb-e98debe7cb2b.png" width="30%" ></a>
