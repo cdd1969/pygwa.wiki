@@ -45,5 +45,5 @@ Select the node "Quick View.0" and click two buttons "View Table", "View Plot" l
 <a href="https://cloud.githubusercontent.com/assets/14345411/12705890/28682206-c879-11e5-9631-4d6f6db24495.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705890/28682206-c879-11e5-9631-4d6f6db24495.png" width="30%" ></a>
 
 
-[readXLShelp]: <https://github.com/cdd1969/pygwa/blob/master/documentation/nodes/readCSV.md>
+[readXLShelp]: <https://github.com/cdd1969/pygwa/wiki/Node%3A-Read-XLS>
 [testdata]: <https://github.com/cdd1969/pygwa/tree/tutorials/test_data.xlsx>
