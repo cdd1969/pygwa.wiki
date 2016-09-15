@@ -1,6 +1,6 @@
 # Tutorial 04: Apply Serfes 1991 Filter (Time-Averaging)
 
-The fluctuation of tidal-influenced groundwater level can sometimes to lead to a situation, when a single set of measurements will not be sufficient to characterize the groundwater flow. In such situations, a net effect of these fluctuations can reveal the flow pattern of groundwater in an aquifer. [Serfes 1991][serfes91] introduced a filtering method, which can be applied to a set of ground- and water-level measurements in order to calculate mean ground- and surface-water elevations respectively. These mean elevations can be used further to assess the mean hydraulic gradient.
+The fluctuation of tidal-influenced groundwater level sometimes lead to a situation, when a single set of measurements will not be sufficient to characterize the groundwater flow. In such situations, a net effect of these fluctuations can reveal the flow pattern of groundwater in an aquifer. [Serfes 1991][serfes91] introduced a filtering method, which can be applied to a set of ground- and water-level measurements in order to calculate mean ground- and surface-water elevations respectively. These mean elevations can be used further to assess the mean hydraulic gradient.
 
 This tutorial explains how to apply the filtering method of [Serfes 1991][serfes91] to your data-set.
 
