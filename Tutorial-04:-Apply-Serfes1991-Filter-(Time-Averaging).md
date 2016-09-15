@@ -1,4 +1,8 @@
-# Tutorial 04: Apply Serfes1991 Filter (Time-Averaging)
+# Tutorial 04: Apply Serfes 1991 Filter (Time-Averaging)
+
+The fluctuation of tidal-influenced groundwater level can sometimes to lead to a situation, when a single set of measurements will not be sufficient to characterize the groundwater flow. In such situations, a net effect of these fluctuations can reveal the flow pattern of groundwater in an aquifer. [Serfes 1991][serfes91] introduced a filtering method, which can be applied to a set of ground- and water-level measurements in order to calculate mean ground- and surface-water elevations respectively. These mean elevations can be used further to assess the mean hydraulic gradient.
+
+This tutorial explains how to apply the filtering method of [Serfes 1991][serfes91] to your data-set.
 
 ##### Step 1
 Load the test data as described in the [first tutorial][tutorial01]. Additionally add node **Serfes Filter** and connect it with "readXLS.0".
@@ -28,4 +32,4 @@ Let's now inspect filtered results. To do that, we will plot time-series on one 
 
 [tutorial01]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-01:-Read-Excel-File>
 [tutorial02]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-02:-Plot-Timeseries>
-[serfes91]: <my_link>
+[serfes91]: <https://pubs.er.usgs.gov/publication/70016699>
