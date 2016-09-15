@@ -3,7 +3,7 @@
 This tutorial explains how to extract data-tables from PyGWA and save them locally on the computer. Since PyGWA mainly works with the tabular data, the export option into a spreadsheet or a ASCII-file is considered. In this tutorial we will save results of the calculation (from [this tutorial][tutorial04]) into an Excel-spreadsheets.
 
 ##### Step 1
-Repeat steps 1-3 from tutorial [serfes1991][tutorial04].
+Repeat steps 1-3 from tutorial [Apply Time-Averaging][tutorial04].
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12782576/75a3d1dc-ca7c-11e5-912c-c807bc252af7.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12782576/75a3d1dc-ca7c-11e5-912c-c807bc252af7.png" width="30%" ></a>
 
