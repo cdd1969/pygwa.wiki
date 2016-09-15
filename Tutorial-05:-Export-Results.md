@@ -8,7 +8,7 @@ Repeat steps 1-3 from tutorial [Apply Serfes1991 Filter][tutorial04].
 <a href="https://cloud.githubusercontent.com/assets/14345411/12782576/75a3d1dc-ca7c-11e5-912c-c807bc252af7.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12782576/75a3d1dc-ca7c-11e5-912c-c807bc252af7.png" width="30%" ></a>
 
 ##### Step 2 (export using buffer)
-Select the node "Quick View.0" and click on *View Table* button. A new window labeled "QuickView: Table View" pops-up. Select all cells in the table by pressing `Ctrl+A` and copy by pressing `Ctrl+C` (alternatively from context menu: `RMB > copy all`). Now the data-set is in the buffer. Open your favorite spread-sheet software (e.g. Excel, Libre Office Calc) or text-editor and paste data by pressing `Ctrl+V`.
+Select the node "Quick View.0" and click on *View Table* button. A new window labeled "QuickView: Table View" pops-up. Select all cells in the table by pressing `Ctrl+A` and copy by pressing `Ctrl+C` (alternatively from context menu: `RMB > copy all`). Now the data-set is in the buffer. Open your favorite spreadsheet software (e.g. Excel, Libre Office Calc) or text-editor and paste data by pressing `Ctrl+V`.
 
 ##### Step 2 (direct export into spreadsheet)
 Add a new node of type **Write XLS** and connect it with the "Serfes Filter.0"'s output terminal. Now in the *Node Controls* of "Write XLS.0" click the button *Save file*.
