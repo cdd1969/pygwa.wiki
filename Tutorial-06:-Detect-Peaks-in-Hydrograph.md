@@ -1,6 +1,6 @@
 # Tutorial 06: Detect Peaks in Hydrograph
 
-This tutorial describes how to detect low-water and high-water peaks in a given hydrograph.
+For the evaluation of a damping effect of an aquifer on groundwater, the two parameters are of particular interest: signal (water-level hydrograph) magnitude damping and the shift in phase. These two parameters can be investigated by a comparison of corresponding peak (low/high water) values of canal- and groundwater-hydrographs. PyGWA has an instrument, that allows to detect high- and low-water peaks in a sinusoidal water-level timeseries. In this tutorial we will learn how to detect peaks with PyGWA with help of the example data-set.
 
 ##### Step 1
 Load the test data as described in the [first tutorial][tutorial01]. Additionally add node **detectPeaks_ts** and connect it with "readXLS.0".
