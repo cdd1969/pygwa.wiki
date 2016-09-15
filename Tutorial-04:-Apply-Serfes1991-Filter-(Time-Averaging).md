@@ -5,7 +5,7 @@ The fluctuation of tidal-influenced groundwater level sometimes lead to a situat
 This tutorial explains how to apply the filtering method of [Serfes 1991][serfes91] to your data-set.
 
 ##### Step 1
-Load the test data as described in the [first tutorial][tutorial01]. Additionally add node **Serfes Filter** and connect it with "readXLS.0".
+Load the test data as described in the [first tutorial][tutorial01]. Additionally add node **Serfes Filter** and connect it with "Read XLS.0".
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12781256/87ccd2b8-ca73-11e5-9b9b-e660e50848c5.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12781256/87ccd2b8-ca73-11e5-9b9b-e660e50848c5.png" width="30%" ></a>
 
@@ -15,7 +15,7 @@ Now select node "Serfes Filter.0" and take a look at *Node Controls*. Select a c
 <a href="https://cloud.githubusercontent.com/assets/14345411/12781257/87e57070-ca73-11e5-83b1-e8b01518951c.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12781257/87e57070-ca73-11e5-83b1-e8b01518951c.png" width="30%" ></a>
 
 ##### Step 3
-Node "Serfes Filter.0" have done the calculation and have placed the result in the terminal "Out". To view the result add new node of type **QuickView** and connect it to "Serfes Filter.0"'s output terminal. Now in the *Node Controls* of "QuickView.0" we can see, that 4 new data-columns were added:
+Node "Serfes Filter.0" have done the calculation and have placed the result in the terminal "Out". To view the result add new node of type **Quick View** and connect it to "Serfes Filter.0"'s output terminal. Now in the *Node Controls* of "Quick View.0" we can see, that 4 new data-columns were added:
 - Well_1_timeAverage 
 - Well_2_timeAverage
 - Well_3_timeAverage 
