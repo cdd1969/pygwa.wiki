@@ -24,7 +24,7 @@ Node "Serfes Filter.0" has done the calculation and placed results in the termin
 <a href="https://cloud.githubusercontent.com/assets/14345411/12781259/87f29502-ca73-11e5-8fc8-15cb535bf684.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12781259/87f29502-ca73-11e5-8fc8-15cb535bf684.png" width="30%" ></a>
 
 ##### Step 4
-Let's inspect filtered results. To do that, we will plot original and filtered water-level time-series on one canvas (see this [tutorial][tutorial02] for details). On the screenshot below only two time-series "River" and "River\_timeAverage" are compared, but of course you may add well-time-series as well.
+Let's inspect filtered results. To do that, we will plot original and filtered water-level time-series on one canvas (see this [tutorial][tutorial02] for details). The screenshot below compares only two time-series "River" and "River\_timeAverage", however you may add any extra time-series as well.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12781258/87f2b9a6-ca73-11e5-8ce6-468958657704.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12781258/87f2b9a6-ca73-11e5-8ce6-468958657704.png" width="30%" ></a>
 <a href="https://cloud.githubusercontent.com/assets/14345411/12781261/8b44e7fa-ca73-11e5-97a4-1cb43b320d9a.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12781261/8b44e7fa-ca73-11e5-97a4-1cb43b320d9a.png" width="30%" ></a>
