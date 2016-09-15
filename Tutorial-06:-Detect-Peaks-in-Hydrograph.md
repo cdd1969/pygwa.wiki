@@ -3,12 +3,12 @@
 For the evaluation of a damping effect of an aquifer on groundwater, the two parameters are of particular interest: signal (water-level hydrograph) magnitude damping and the shift in phase. These two parameters can be investigated by a comparison of corresponding peak (low/high water) values of canal- and groundwater-hydrographs. PyGWA has an instrument, that allows to detect high- and low-water peaks in a sinusoidal water-level timeseries. In this tutorial we will learn how to detect peaks in PyGWA with help of the example data-set.
 
 ##### Step 1
-Load the test data as described in the [first tutorial][tutorial01]. Additionally add node **detectPeaks_ts** and connect it with "readXLS.0".
+Load the test data as described in the [first tutorial][tutorial01]. Additionally add node **Detect Peaks** and connect it with the "Read XLS.0".
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12783776/b4ef66a6-ca83-11e5-9016-24648bf68178.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12783776/b4ef66a6-ca83-11e5-9016-24648bf68178.png" width="30%" ></a>
 
 ##### Step 2
-Now select node "detectPeaks_ts.0" and within its *Node Controls* set correct values for *column* and *datetime* parameters. In this example we want to find peaks of river hydrograph, thus selecting "River" and "Datetime" respectively (see screenshot). A plot pops up, which shows in green dot detected high-water extrema and in red - low-water extrema. Unfortunately, not every peak is detected (see screenshot). To fix that, proceed with **Step 3**
+Now select the node "Detect Peaks.0". Within its *Node Controls* set correct values for *column* and *datetime* parameters. In this example we want to find peaks of a river hydrograph, therefore we select "River" and "Datetime" respectively (see screenshot). A plot pops up, which shows in green dot detected high-water extrema and in red - low-water extrema. Unfortunately, not every peak is detected (see screenshot). To fix that, proceed with **Step 3**
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12783777/b4f2107c-ca83-11e5-9ff9-5a06e0673800.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12783777/b4f2107c-ca83-11e5-9ff9-5a06e0673800.png" width="30%" ></a>
 <a href="https://cloud.githubusercontent.com/assets/14345411/12783779/b816f9c0-ca83-11e5-9efe-699cf1002053.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12783779/b816f9c0-ca83-11e5-9efe-699cf1002053.png" width="30%" ></a>
@@ -58,4 +58,3 @@ Rows:
 
 [tutorial01]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-01:-Read-Excel-File>
 [tutorial02]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-02:-Plot-Timeseries>
-[serfes91]: <my_link>
