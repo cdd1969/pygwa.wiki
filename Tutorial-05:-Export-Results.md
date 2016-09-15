@@ -11,7 +11,7 @@ Repeat steps 1-3 from tutorial [Apply Serfes1991 Filter][tutorial04].
 Select the node "Quick View.0" and click on *View Table* button. A new window labeled "QuickView: Table View" pops-up. Next you need to select all cells in the table by pressing Ctrl+A and then Ctrl+C (alternatively from context menu: *rmb > copy all*). Now the data-set is in the buffer. Open your favorite spread-sheet software (i.e. Excel, Libre Office Calc) or text-editor and paste data by pressing Ctrl+V.
 
 ##### Step 2 (direct export into spreadsheet)
-Add new node of type **Write XLS** and connect it to "Serfes Filter.0"'s output terminal. Now in the *Node Controls* of "Write XLS.0" click button *Save file*.
+Add a new node of type **Write XLS** and connect it with "Serfes Filter.0"'s output terminal. Now in the *Node Controls* of "Write XLS.0" click button *Save file*.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12782575/75a19f5c-ca7c-11e5-9bf4-fa5fe6dd057c.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12782575/75a19f5c-ca7c-11e5-9bf4-fa5fe6dd057c.png" width="30%" ></a>
 
