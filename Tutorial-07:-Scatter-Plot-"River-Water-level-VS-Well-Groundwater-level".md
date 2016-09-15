@@ -1,6 +1,10 @@
 # Tutorial 07: Scatter Plot "River Water-level VS Well Groundwater-level"
 
-In order to see the correlation between the canal- and surface-water, a scatter plot can be created with PyGWA. In this tutorial we will learn how to create a simple flowchart for generation of such a scatter plot. First, the task has to be split into simplier sub-tasks (see algorithm below), which will be solved sequentially.
+In order to see the correlation between the canal- and surface-water, a scatter plot can be created with PyGWA. In this tutorial we will learn how to create a simple flowchart for generation of such a scatter plot.
+
+***
+
+First, the task has to be split into simplier sub-tasks (see algorithm below), which will be solved sequentially.
 
 **Algorithm**:
 - load data (step 1)
