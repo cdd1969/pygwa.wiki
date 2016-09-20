@@ -2,10 +2,10 @@
 
 As tidal influenced groundwater propagates into the aquifer,the pressure fluctuation are damped. The damping occurs in two phenomena:
 
-1. amplitude decrease of the fluctuation
-2. shift in time of the peak occurrence
+1. an amplitude decrease of the fluctuation
+2. a shift in time of the peak occurrence
 
-The amplitude decrease can be described with a *Tidal Efficiency Factor*. In the simplest form, this factor is the ratio of the fluctuation amplitude in ground- and canal-water.
+An amplitude decrease can be described with a *Tidal Efficiency Factor*. In the simplest form, this factor is the ratio of the fluctuation amplitudes in ground- and canal-water.
 
 Here we will find out how to calculate this *Tidal Efficiency Factor* with several methods in PyGWA.
 
@@ -15,20 +15,19 @@ Load the test data as described in the [first tutorial][tutorial01]. Add two nod
 <a href="https://cloud.githubusercontent.com/assets/14345411/12820905/5a666dfe-cb61-11e5-8ec9-cfc991ff4da6.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820905/5a666dfe-cb61-11e5-8ec9-cfc991ff4da6.png" width="30%" ></a>
 
 #### Step 2
-Now we need to match peaks of "River" and "Well_1". Practically, for each fluctuation in "River" find a corresponding fluctuation in "Well_1" (**note: a corresponding peak will be most likely delayed in time**). Add a new node **Match Peaks** and pass the required data to the input terminals ("W_peaks" - canal water peaks; "GW_peaks" - groundwater peaks). In this example we would do the matching based on the following criterea:
+Now we need to match peaks of "River" and "Well_1". Practically, for each fluctuation in "River" find a corresponding fluctuation in "Well_1" (*note: a corresponding peak will be most likely delayed in time*). Add a new node **Match Peaks** and pass the required data to the input terminals ("W_peaks" - canal water peaks; "GW_peaks" - groundwater peaks). In this example we would do the matching based on the following criterea:
 - the groundwater *min* peak is the nearest (in time-span) to the canal *min* peak
 - peaks in groundwater should not be delayed more than 1 hours in comparison to the canal peaks.
 
-Select the node and proceed with setting parameters^ *Match Option* - "Closest Time"; *Match Column* - "time_min"; *side* - "right (>=t)", *use_window* - True; *window* - "1". Also add **QuickView** node to view the results of matching. Result is a table with following 16 columns (first 8 columns describe the data-set passed to "W_peaks" terminal, the last 8 columns have prefix "md_" and describe **m**atche**d** peaks from the data-set in terminal "GW_peaks"):
-- **N**: index of the tidal cycle
-- **ind_min**: index of the current low-water peak value within the original hydrograph array.
-- **ind_max**: index of the current high-water peak value within the original hydrograph array.
-- **time_min**: date-time of the current low-water peak.
-- **time_max**: date-time of the current high-water peak.
-- **val_min**: actually the value of the current low-water peak.
-- **val_max**: actually the value of the current high-water peak.
-- **tidehub**: difference between "val_min" and "val_max"
-- another 8 columns with prefix **md_** are analogous and describe **m**atche**d** data.
+Select the node and set parameters:
+- *Match Option* - "Closest Time"
+- *Match Column* - "time_min"
+- *side* - "right (>=t)"
+- *use_window* - True
+- *window* - "1"
+
+Also add a **Quick View** node to view the results of matching. Result is a table with 18 columns (the first 9 columns describe the data-set passed to "W_peaks" terminal, the last 9 columns (which have a "md_" prefix) describe the *matched* peaks from the data-set in terminal "GW_peaks". The description of each column can be found in [node's docs][matchpeaks_docs].
+
 
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12820906/5a693ffc-cb61-11e5-9106-6fea992354a6.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820906/5a693ffc-cb61-11e5-9106-6fea992354a6.png" width="30%" ></a>
@@ -42,3 +41,4 @@ Add node **tidalEfficiency** and connect it to original data-set (terminal *df*,
 
 [tutorial01]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-01:-Read-Excel-File>
 [tutorial06]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-06:-Detect-Peaks-in-Hydrograph>
+[matchpeaks_docs]: <https://github.com/cdd1969/pygwa/wiki/Node%3A-Match-Peaks>
