@@ -35,7 +35,7 @@ Also add a **Quick View** node to view the results of matching. Result is a tabl
 
 
 #### Step 3
-Add node **tidalEfficiency** and connect it to original data-set (terminal *df*, acronym for "data-frame") and to matched peaks (terminal *matched_peaks*). Set proper values for parameters *river* (river hydrograph), *gw* (groundwater hydrograph) and *datetime* (column with date-time information). These three params are related to the original data-set passed to terminal *df*! Finally choose computation *method*. The determined Tidal Efficiency Factor will be displayed in *Node Controls* under *E =* and will be placed to the output terminal *E* of the node "tidalEfficiency.0"
+Add a node **Tidal Efficiency** and connect it to the original data-set (terminal *df*, acronym for "data-frame") and to the matched peaks (terminal *matched_peaks*). Set proper values for parameters *river* (river hydrograph), *gw* (groundwater hydrograph) and *datetime* (column with date-time information). These three params are related to the original data-set in terminal *df*. Finally choose a computation *method*. The determined *Tidal Efficiency Factor* will be displayed in *Node Controls* under *E =* and will be placed into the output terminal *E* of the node "tidalEfficiency.0"
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12820952/980d634c-cb61-11e5-8af6-26685da1f619.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820952/980d634c-cb61-11e5-8af6-26685da1f619.png" width="30%" ></a>
 
