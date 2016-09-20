@@ -16,7 +16,7 @@ Now select the node "Detect Peaks.0". Within its *Node Controls* set correct val
 <a href="https://cloud.githubusercontent.com/assets/14345411/12783779/b816f9c0-ca83-11e5-9efe-699cf1002053.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12783779/b816f9c0-ca83-11e5-9efe-699cf1002053.png" width="30%" ></a>
 
 ##### Step 3
-To control the distance between the detected peaks set appropriate *Peak Detection Params*: parameters *T* (awaited period of the sinusoidal signal) and the *dt* (period correction). These two parameters serve as a more convenient definition of the original-function's parameter *order* (sed [scipy documentation][scipy_extrema]), which is calculated automatically. 
+To control the distance between the detected peaks set appropriate *Peak Detection Params*: parameters *T* (awaited period of the sinusoidal signal) and the *dt* (period correction). These two parameters serve as a more convenient definition of the original-function's parameter *order* (see [scipy documentation][scipy_extrema]), which is calculated automatically. 
 
 Note that the node "Detect Peaks" has the *Plausibility Check Params* section. After the peaks are detected, the  "time-distance" between them is controlled. It is controlled in three separate sessions consequently:
 
@@ -33,13 +33,9 @@ If the actual "time-distance" between the peaks exceeds allowed borders (which a
 <a href="https://cloud.githubusercontent.com/assets/14345411/12783787/be725c60-ca83-11e5-9160-b1e8aeb5f9fb.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12783787/be725c60-ca83-11e5-9160-b1e8aeb5f9fb.png" width="30%" ></a>
 
 ##### Step 4
-After the peaks
+Now we can examine the detected peaks in two different tables. The node provides two output terminals "raw" and "peaks". The first one ("raw") contains a table with the raw results before constructing the tidal cycles (each cycle consists of a MIN-MAX pair), where the second one ("peaks") -- a table with peaks that are already combined into tidal cycles. For the further processing you will be mostly interested in the "final" results -- namely the table in terminal "peaks".
 
-<a href="https://cloud.githubusercontent.com/assets/14345411/12793474/1c5738aa-cab1-11e5-93c0-a452f51b9242.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12793474/1c5738aa-cab1-11e5-93c0-a452f51b9242.png" width="30%" ></a>
-<a href="https://cloud.githubusercontent.com/assets/14345411/12793475/1f94eae4-cab1-11e5-8ebe-077b459ada5e.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12793475/1f94eae4-cab1-11e5-8ebe-077b459ada5e.png" width="30%" ></a>
-
-##### Step 5
-Finally we will inspect the result, by connecting the node **QuickView** and opening the *Table View*. We have a table with following 9 columns and 67 rows.
+Finally we will inspect the result by connecting a node **Quick View** to the terminal "peaks" and opening the *Table View*. We have a table with following 10 columns and 34 rows.
 
 Columns:
 - **N**: number of the tidal cycle
@@ -50,10 +46,11 @@ Columns:
 - **val_min**: actually the value of the current low-water peak.
 - **val_max**: actually the value of the current high-water peak.
 - **time_diff**: is the time-difference between *max* and *min* peaks
-- **check**: flag showing if the criteria mentioned in [step 4] is met.
+- **tidal_range**: difference between *max* and *min* values.
+- **name**: name of the original signal hydrograph (used for to automatize further processing)
 
 Rows:
-- number of low/high-water pairs
+- number of constructed tidal cycles (low/high-water pairs)
 
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12793476/21a31914-cab1-11e5-8dc8-33accc8c1ace.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12793476/21a31914-cab1-11e5-8dc8-33accc8c1ace.png" width="30%" ></a>
