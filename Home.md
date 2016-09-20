@@ -19,12 +19,11 @@ PyGWA was designed to solve some specific problems (see list below), but it can 
 Problems that PyGWA can handle:
 
 - plot so called "overheads"
-- determination of the Tidal Efficiency
-- determination of the Timelag
+- determination of the Tidal Efficiency and the Timelag based on the [Erskine 1991 approach][erskine1991]
 - determination of the aquifer Diffusivity based on [Ferris 1952 equations][ferris1952]
-- estimation of mean water level based on Serfes 1991 approach
-- determination of the mean hydraulic gradient based on Devlin 2003 approach
-- generation of the groundwater signal based on different approaches (Ferris 1952, Xia et al 2007)
+- estimation of mean water level based on [Serfes 1991 approach][serfes1991]
+- determination of the mean hydraulic gradient based on [Devlin 2003 approach][devlin2003]
+- generation of the groundwater signal based on different approaches (Ferris 1952, [Xia et al 2007][xia2007], [Song et al 2007][song2007])
 - spectral analysis with Fast Fourier Transformations
 - quantitative analysis with histograms
 - interpolation of missing data
@@ -51,3 +50,8 @@ Typical workflow will include:
 
 
 [ferris1952]: <https://pubs.er.usgs.gov/publication/70133368>
+[serfes1991]: <http://info.ngwa.org/GWOL/pdf/912054798.PDF>
+[devlin2003]: <https://info.ngwa.org/GWOL/pdf/031576682.pdf>
+[erskine1991]: <http://onlinelibrary.wiley.com/doi/10.1111/j.1745-6584.1991.tb00547.x/full>
+[xia2007]: <http://www.sciencedirect.com/science/article/pii/S0022169407000662>
+[song2007]: <http://www.sciencedirect.com/science/article/pii/S0022169407002399>
