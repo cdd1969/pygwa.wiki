@@ -10,14 +10,14 @@ The amplitude decrease can be described with a *Tidal Efficiency Factor*. In the
 Here we will find out how to calculate this *Tidal Efficiency Factor* with several methods in PyGWA.
 
 #### Step 1
-Load the test data as described in the [first tutorial][tutorial01]. Add two nodes of type **detectPeaks_ts** (they are named as "peak_river" and "peak_gw1" on the screenshot below) and detect peaks for "River" and "Well\_1" (see [this tutorial][tutorial06] for details)
+Load the test data as described in the [first tutorial][tutorial01]. Add two nodes of type **Detect Peaks** (they are named as "peak_river" and "peak_gw1" on the screenshot below) and find the peaks for "River" and "Well\_1" hydrographs (see [this tutorial][tutorial06] for details).
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12820905/5a666dfe-cb61-11e5-8ec9-cfc991ff4da6.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12820905/5a666dfe-cb61-11e5-8ec9-cfc991ff4da6.png" width="30%" ></a>
 
 #### Step 2
-Now we need to match peaks of "River" and "Well_1", or in other words for each peaks that occurs in "River" find corresponding peak in "Well_1" (note, that corresponding peaks will most likely have time-delay). Add a new node **matchpeaks** and connect the input terminals. In this example we would like to consider groundwater peaks matched to a river peak if:
-- the well low-water peak has closest time to river low-water peak
-- we consider searching well peaks that have time-delay up to 1 hour regarding river low-water peak.
+Now we need to match peaks of "River" and "Well_1". Practically, for each fluctuation in "River" find a corresponding fluctuation in "Well_1" (**note: a corresponding peak will be most likely delayed in time**). Add a new node **Match Peaks** and pass the required data to the input terminals ("W_peaks" - canal water peaks; "GW_peaks" - groundwater peaks). In this example we would do the matching based on the following criterea:
+- the groundwater *min* peak is the nearest (in time-span) to the canal *min* peak
+- peaks in groundwater should not be delayed more than 1 hours in comparison to the canal peaks.
 
 Select the node and proceed with setting parameters^ *Match Option* - "Closest Time"; *Match Column* - "time_min"; *side* - "right (>=t)", *use_window* - True; *window* - "1". Also add **QuickView** node to view the results of matching. Result is a table with following 16 columns (first 8 columns describe the data-set passed to "W_peaks" terminal, the last 8 columns have prefix "md_" and describe **m**atche**d** peaks from the data-set in terminal "GW_peaks"):
 - **N**: index of the tidal cycle
