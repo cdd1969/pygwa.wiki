@@ -5,7 +5,9 @@ As tidal influenced groundwater propagates into the aquifer,the pressure fluctua
 1. amplitude decrease of the fluctuation
 2. shift in time of the peak occurrence
 
-The amplitude decrease can be described with a *Tidal Efficiency Factor*. In the simpliest form this factor is the ratio of the fluctuation amplitude in ground- and canal-water. This tutorial explains how to calculate this*Tidal Efficiency Factor* with several methods.
+The amplitude decrease can be described with a *Tidal Efficiency Factor*. In the simplest form, this factor is the ratio of the fluctuation amplitude in ground- and canal-water.
+
+Here we will find out how to calculate this *Tidal Efficiency Factor* with several methods in PyGWA.
 
 #### Step 1
 Load the test data as described in the [first tutorial][tutorial01]. Add two nodes of type **detectPeaks_ts** (they are named as "peak_river" and "peak_gw1" on the screenshot below) and detect peaks for "River" and "Well\_1" (see [this tutorial][tutorial06] for details)
