@@ -1,4 +1,4 @@
-After all dependencies have been installed, download the latest source-code from github:
+After all [dependencies](https://github.com/cdd1969/pygwa/wiki/Install-Dependencies) have been installed, download the latest source-code from github:
 ``` sh
 git clone https://github.com/cdd1969/pygwa
 ```
