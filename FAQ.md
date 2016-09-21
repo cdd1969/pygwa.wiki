@@ -11,5 +11,5 @@ A node that is outlined with red, experiences an error during the processing. Re
 #### 4. I have loaded the Excel spreadsheet successfully, but in a processing node I can not select column with "Datetime" -- datetime selection combobox is empty.
 This problem is due to the wrong format of the datetime column. Try to pass the data-set to the "QuickView" node. There you should see that the datetime-column has \<str\>, \<unicode\> or \<object\> datatype. Try changing column datatype to \<datetime\> in Excel and re-saving the spreadsheet.
 
-#### 5. Can I edit tables manually in PyGWA
+#### 5. Can I edit tables manually in PyGWA?
 No. You have to export a table from PyGWA into another editing software
