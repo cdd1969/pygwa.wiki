@@ -2,6 +2,8 @@
 
 This tutorial explains how to extract data-tables from PyGWA and save them locally on the computer. Since PyGWA mainly works with the tabular data, the export option into a spreadsheet or a ASCII-file is considered. In this tutorial we will save results of the calculation (from [this tutorial][tutorial04]) into an Excel-spreadsheets.
 
+***
+
 ##### Step 1
 Repeat steps 1-3 from tutorial [Apply Serfes1991 Filter][tutorial04].
 
