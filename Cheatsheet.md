@@ -5,7 +5,7 @@ This page provides a list of schemes describing basic steps of solving common pr
 - [Determination of the aquifer Diffusivity based on Ferris 1952 equations](#determination-of-the-aquifer-diffusivity-based-on-ferris-1952-equations)
 - [Determination of the mean water level based on Serfes 1991 approach](#determination-of-the-mean-water-level-based-on-serfes-1991-approach)
 - [Determination of the mean hydraulic gradient based on Devlin 2003 approach](#determination-of-the-mean-hydraulic-gradient-based-on-devlin-2003-approach)
-- [Generation of the groundwater signal based on different approaches (Ferris 1952, Xia et al 2007)](#generation-of-the-groundwater-signal-based-on-different-approaches)
+- [Generation of the groundwater signal based on different approaches (Ferris 1952, Xia et al 2007, Song et al 2007)](#generation-of-the-groundwater-signal-based-on-different-approaches)
 
 
 ## Determination of the Tidal Efficiency
