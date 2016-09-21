@@ -1,6 +1,6 @@
 # Tutorial 01: Read Excel File
 
-One of the most convinient way so store timeseries data is to use spreadsheets. This tutorial explains how to load information from an EXCEL spreadsheet into **PyGWA** for further processing.
+One of the most convinient ways so store timeseries data is to use spreadsheets. This tutorial explains how to load information from an MS Excel/OpenOffice spreadsheet into **PyGWA** for further processing.
 
 ##### Step 1
 Open New Flowchart (Menu -> Flowchart -> New).
@@ -8,22 +8,22 @@ Open New Flowchart (Menu -> Flowchart -> New).
 <a href="https://cloud.githubusercontent.com/assets/14345411/12705885/2849658c-c879-11e5-93f4-53c3d82c6aa0.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705885/2849658c-c879-11e5-93f4-53c3d82c6aa0.png" width="30%" ></a>
 
 ##### Step 2
-Find Node ***Read XLS*** in Node Library by typing in search field.
+Find the Node ***Read XLS*** in the Node Library.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12705884/2848d324-c879-11e5-8f73-55081bd704f6.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705884/2848d324-c879-11e5-8f73-55081bd704f6.png" width="30%" ></a>
 
 ##### Step 3
-Now add the Node ***Read XLS*** to the flowchart canvas by drag'n'dropping the node's name to the black area. A graphical representation of the Node should appear on canvas (you can adjust zoom level by scrolling the mouse wheel). New Node has name "Read XLS.0". Note that the dock-widget *Node Controls* (bottom-left part of the window) now shows the name of the selected node (newly created nodes are automatically selected) and UI-controls of the "Read XLS.0".
+Now place a Node ***Read XLS*** to the flowchart canvas by drag'n'dropping the node's name into the black area. A graphical representation of the Node should appear on the canvas (you can adjust zoom level by scrolling the mouse wheel). A nNew Node has is called "Read XLS.0". Note that the dock-widget *Node Controls* now shows the name of the selected node (newly created nodes are automatically selected) and UI-controls of the "Read XLS.0".
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12705886/284bb698-c879-11e5-9294-cc2bea479ae0.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705886/284bb698-c879-11e5-9294-cc2bea479ae0.png" width="30%" ></a>
 
 ##### Step 4
-Now select the file to load by pressing the button "Select File" in the *Node Controls* dock-widget. A pop-up selection window appears. Select the test data-file (first dowload it [here][testdata]) and click "Open". The pop-up window closes.
+Now, in order to select a *.xls* data-file, press the button "Select File" in the *Node Controls* dock-widget. A pop-up selection window appears. Select there the test data-file (abailable [here][testdata]) and click "Open".
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12705887/284c78da-c879-11e5-8871-7f5aac4142e9.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705887/284c78da-c879-11e5-8871-7f5aac4142e9.png" width="30%" ></a>
 
 ##### Step 5
-Now the file is selected by not yet loaded! You may adjust some parameters in UI-controls (see [Read XLS Node Help][readXLShelp] for parameters description), that will affect the way the data will be loaded. Finally click "Load File" button in the Node UI-controls. This will run the script behind the scenes and inform user of the loading status. Select the node "Read XLS.0" by clicking it on the canvas (the selected node is highlighted) and inspect the dock-widget *Selected Node* (bottom under the black canvas). An object of loaded data is placed in the output terminal "output" of the "Read XLS.0" node. At this step the data is loaded. You may want to check what exactly has been loaded. To do so, proceed with steps 6-8.
+Now the file is selected by not yet loaded! You may adjust some loading parameters in UI-controls (see [Read XLS Node Help][readXLShelp] for the parameters' description). Finally click "Load File" button in the Node UI-controls. This will run the script behind the scenes and inform user about the loading status. Select the node "Read XLS.0" by clicking it on the canvas (the selected node is highlighted) and inspect the dock-widget *Selected Node*. The loaded data is placed in the output terminal "output" of the "Read XLS.0" node. At this step the data is loaded. You may want to check what exactly has been loaded. To do so, proceed to the steps 6-8.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12705888/28678e90-c879-11e5-9905-68a0e6272705.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705888/28678e90-c879-11e5-9905-68a0e6272705.png" width="30%" ></a>
 
@@ -46,4 +46,4 @@ Select the node "Quick View.0" and click two buttons "View Table", "View Plot" l
 
 
 [readXLShelp]: <https://github.com/cdd1969/pygwa/wiki/Node%3A-Read-XLS>
-[testdata]: <https://github.com/cdd1969/pygwa/tree/tutorials/test_data.xlsx>
+[testdata]: <https://github.com/cdd1969/pygwa/blob/master/examples/data/test_data.xlsx>
