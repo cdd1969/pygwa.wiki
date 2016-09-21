@@ -3,7 +3,7 @@
 One of the most convinient ways so store timeseries data is to use spreadsheets. This tutorial explains how to load information from an MS Excel/OpenOffice spreadsheet into **PyGWA** for further processing.
 
 ##### Step 1
-Open New Flowchart (Menu -> Flowchart -> New).
+Create a new flowchart (Menu -> Flowchart -> New).
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12705885/2849658c-c879-11e5-93f4-53c3d82c6aa0.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705885/2849658c-c879-11e5-93f4-53c3d82c6aa0.png" width="30%" ></a>
 
