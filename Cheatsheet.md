@@ -1,4 +1,4 @@
-This page provides a list of schemes that describe basic steps of solving some problems.
+This page provides a list of schemes describing basic steps of solving common problems.
 
 - [Determination of the Tidal Efficiency](#determination-of-the-tidal-efficiency)
 - [Determination of the Timelag](#determination-of-the-timelag)
