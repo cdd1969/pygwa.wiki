@@ -1,4 +1,4 @@
-# Tutorial 06: Detect Peaks in Hydrograph
+# Tutorial 06: Detect Peaks of a Hydrograph
 
 For the evaluation of a damping effect of an aquifer on groundwater, the two parameters are of particular interest: signal (water-level hydrograph) magnitude damping and the shift in phase. These two parameters can be investigated by a comparison of corresponding peak (low/high water) values of canal- and groundwater-hydrographs. PyGWA has an instrument, that allows to detect high- and low-water peaks in a sinusoidal water-level timeseries.
 
