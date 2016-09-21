@@ -2,6 +2,8 @@
 
 Sometimes the data contains missing values. This tutorial shows how to use the tool to interpolate (*note: NOT extrapolate!*) those NaNs.
 
+***
+
 ##### Step 1
 Load the [test-data with missing values][test_data_missing] as described in the [first tutorial][tutorial01]. Select node "Quick View.0" and take a look at the columns that were loaded: for some reason columns "Well\_1" and "Well\_3" are of type "object" and not "float64" as expected (since we have floating point data of water-level measurements). If we open the Excel-spreadsheet we will see, that some missing values are written as "---" and others as blank cells. Proceed to step 2 to learn how to fix that.
 
@@ -53,3 +55,4 @@ You may want to examine the output of interpolation in another way. Add new node
 
 [test_data_missing]: <https://github.com/cdd1969/pygwa/tree/tutorials/test_data_missing.xlsx>
 [tutorial01]: <https://github.com/cdd1969/pygwa/wiki/Tutorial-01:-Read-Excel-File>
+***
