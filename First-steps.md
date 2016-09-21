@@ -1,5 +1,5 @@
-Consider doing tutorials that will make understand the program. Tutorials are always available in the sidebar.
+1. Consider doing tutorials that will make understand the program. Tutorials can be found on the right in the sidebar.
 
-More detailed information about specific node is available in the section **Node Library** in the sidebar.
+2. Each of the registered nodes has it's own decription page. It is accessible in the section **Node Library** in the sidebar.
 
-Explanation schemes that help to remind how to solve main problems are available at [[cheatsheet]] page
+3. If you want just to have an idea of constructing a flowchart, you may turn your attention to the [[cheatsheet]] wiki-page, where the explanation schemes for main problems are presented. 
