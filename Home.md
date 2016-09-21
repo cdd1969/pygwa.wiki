@@ -1,6 +1,6 @@
 # Welcome to the PyGWA wiki!
 
-Visit [https://github.com/cdd1969/pygwa/wiki](https://github.com/cdd1969/pygwa/wiki) for the newest version of the documentation
+Visit [this page][https://github.com/cdd1969/pygwa/wiki](https://github.com/cdd1969/pygwa/wiki) for the latest version of the documentation
 
 ---
 1. [What is PyGWA?](#what-is-pygwa)
