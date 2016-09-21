@@ -4,6 +4,8 @@ The fluctuation of tidal-influenced groundwater level sometimes lead to a situat
 
 This tutorial explains how to apply the filtering method of [Serfes 1991][serfes91] to your data-set.
 
+***
+
 ##### Step 1
 Load the test data as described in the [first tutorial][tutorial01]. Additionally add node **Serfes Filter** and connect it with "Read XLS.0".
 
