@@ -9,6 +9,8 @@ An amplitude decrease can be described with a *Tidal Efficiency Factor*. In the 
 
 Here we will find out how to calculate this *Tidal Efficiency Factor* with several methods in PyGWA.
 
+***
+
 #### Step 1
 Load the test data as described in the [first tutorial][tutorial01]. Add two nodes of type **Detect Peaks** (they are named as "peak_river" and "peak_gw1" on the screenshot below) and find the peaks for "River" and "Well\_1" hydrographs (see [this tutorial][tutorial06] for details).
 
