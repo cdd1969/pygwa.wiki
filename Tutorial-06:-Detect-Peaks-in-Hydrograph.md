@@ -4,6 +4,8 @@ For the evaluation of a damping effect of an aquifer on groundwater, the two par
 
 In this tutorial we will learn how to detect peak values of a hydrograph in PyGWA with help of the example data-set.
 
+***
+
 ##### Step 1
 Load the test data as described in the [first tutorial][tutorial01]. Additionally add node **Detect Peaks** and connect it with the "Read XLS.0".
 
