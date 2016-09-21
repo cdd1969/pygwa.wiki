@@ -36,8 +36,9 @@ PyGWA has a large list of dependencies, including PyQt5 GUI libraries and scient
 - py: [seaborn][seaborn]
 - py: [openpyxl][openpyxl] (1.8.6, not older!)
 - py: [xlwt][xlwt]
+- py: [python log indenter][logger]
 
-
+[logger]: <https://github.com/dstrohl/Python_log_indenter>
 [scipy]: <http://www.scipy.org/index.html>
 [numpy]: <http://www.numpy.org/>
 [seaborn]: <http://stanford.edu/~mwaskom/software/seaborn/>
