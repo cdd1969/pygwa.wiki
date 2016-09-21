@@ -24,7 +24,7 @@ python pygwa.py
 
 PyGWA has a large list of dependencies, including PyQt5 GUI libraries and scientific python packages. A list below gives an overview of requirements.
 
-- Program is known to run on Linux
+- Linux OS (SUSE or Ubuntu)
 - [Python 2.7][python2]
 - py: [PyQt 5][pyqt5] (5.5)
 - py: [pyqtgraph][pyqtgraph]
