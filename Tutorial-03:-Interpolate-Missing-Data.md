@@ -29,27 +29,27 @@ Open sub-menu "GW1". Parameter *NaNs before* is 91 and *NaNs after* is 0. This m
 <a href="https://cloud.githubusercontent.com/assets/14345411/12729396/cac9e310-c926-11e5-8b13-1589903150ad.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12729396/cac9e310-c926-11e5-8b13-1589903150ad.png" width="30%" ></a>
 
 ##### Step 5
-One work-around for this problem can be inserting the approximate point manually: in this case it makes sense to set the low-water peak. Open data-file in a spreadsheet editor (e.g. Excel) and change the cell at column "Well\_1" and row with A=64 (A is the first column) to "-0.05". Save data-file. Switch back to PyGWA, select node "Read XLS.0" and reload data by clicking *Load File*. Select "Interpolate.0" and see the interpolation results for "Well\_1" hitting *Plot* button. Now the interpolation looks much better.
+One solution of this problem can be to insert the approximate point manually: in this case it makes sense to set the low-water peak. Open data-file in a spreadsheet editor (e.g. Excel) and change the cell at column "GW1" and row with A=64 (A is the first column) to "-0.05". Save data-file. Switch back to PyGWA, select node "Read XLS.0" and reload data by clicking *Load File*. Select "Interpolate.0" and see the interpolation results for "GW1" hitting *Plot* button: looks much better.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12729409/d783fa64-c926-11e5-8022-c19a2c8e3e45.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12729409/d783fa64-c926-11e5-8022-c19a2c8e3e45.png" width="30%" ></a>
 <a href="https://cloud.githubusercontent.com/assets/14345411/12729410/d7843b3c-c926-11e5-9c58-c882b8b44da1.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12729410/d7843b3c-c926-11e5-9c58-c882b8b44da1.png" width="30%" ></a>
 
 ##### Step 6
-Lets proceed with *Well\_3*. This timeseries has 5 patches of missing data. First three patches do not cause any problem (even linear interpolation can be applied there), but the last two - do. Lets try to apply interpolation *method* "cubic". This does not look good: number of peaks is incorrect (screenshot below). Lets apply the same technique, described in **step 5**: set manually some points. Open data-file in Excel and manually set the following cells for column "Well\_3":
-- A=257, value=1.01 (A=257 is the row where first column A has value of 257)
+Lets proceed with *GW3*. This timeseries has 5 patches of missing data in total. First three patches do not cause any problem (even linear interpolation can be applied there), but the last two - do. Let's try to apply interpolation *method* "cubic". This does not looks good: number of peaks is incorrect (see screenshots below). Lets apply the same technique, described in **step 5**: set manually some points. Open data-file in a Spreadsheet editor and manually set the following cells for column "GW3":
+- A=257, value=1.01 (A=257 is the row where first column (indexed "A") has value of 257)
 - A=227, value=0.47
 - A=302, value=0.56
 - A=557, value=1.2
 - A=530, value=0.8
 - A=604, value=0.98
 
-Save data-file, reload it. Check the interpolation results now (screenshot below). Looks good.
+Save the data-file, reload it. Check interpolation results now: looks good.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12729411/d797e29a-c926-11e5-8a8e-a5c867557ef3.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12729411/d797e29a-c926-11e5-8a8e-a5c867557ef3.png" width="30%" ></a>
 <a href="https://cloud.githubusercontent.com/assets/14345411/12729408/d7819602-c926-11e5-8e0d-a7575dacbc86.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12729408/d7819602-c926-11e5-8e0d-a7575dacbc86.png" width="30%" ></a>
 
 ##### Step 7
-You may want to examine the output of interpolation in another way. Add new node **Quick View** and connect it with the node "Interpolate.0". Open *Table View*. Two new columns have appeared "Well\_1\_interpolated" and "Well\_3\_interpolated".
+You may want to examine the interpolation in another way. Add a new node **Quick View** and connect it to the node "Interpolate.0". Open *Table View*. Two new columns have appeared "GW1\_interpolated" and "GW3\_interpolated".
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12729416/db64b556-c926-11e5-8da2-81f53e910938.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12729416/db64b556-c926-11e5-8da2-81f53e910938.png" width="30%" ></a>
 <a href="https://cloud.githubusercontent.com/assets/14345411/12729421/deeedaf8-c926-11e5-86be-49c2fdd02d33.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12729421/deeedaf8-c926-11e5-86be-49c2fdd02d33.png" width="30%" ></a>
