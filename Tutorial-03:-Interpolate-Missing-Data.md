@@ -2,10 +2,11 @@
 
 Sometimes the data contains missing values. This tutorial shows how to use the tool to interpolate (*note: NOT extrapolate!*) those NaNs.
 
+The relevant flowchart can be found here: *[/examples/tutorials/03_Extrapolate_NaNs.fc](https://github.com/cdd1969/pygwa/tree/master/examples/tutorials/03_Extrapolate_NaNs.fc)*
 ***
 
 ##### Step 1
-Load the [test-data with missing values][test_data_missing] as described in the [first tutorial][tutorial01]. Select node "Quick View.0" and take a look at the columns that were loaded: for some reason columns "Well\_1" and "Well\_3" are of type "object" and not "float64" as expected (since we have floating point data of water-level measurements). If we open the Excel-spreadsheet we will see, that some missing values are written as "---" and others as blank cells. Proceed to step 2 to learn how to fix that.
+Load the [test-data with missing values][test_data_missing] in a similar manner as described in the [first tutorial][tutorial01]. Select node "Quick View.0" and take a look at the columns that were loaded: for some reason columns "Well\_1" and "Well\_3" are of type "object" and not "float64" as expected (since we have floating point data of water-level measurements). If we open the Excel-spreadsheet we will see, that some missing values are written as "---" and others as blank cells. Proceed to step 2 to learn how to fix that.
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/12729383/bf160f76-c926-11e5-8ecd-988a1498d78a.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12729383/bf160f76-c926-11e5-8ecd-988a1498d78a.png" width="30%" ></a>
 
