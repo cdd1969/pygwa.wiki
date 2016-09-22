@@ -2,6 +2,7 @@
 
 It is always good to inspect the timeseries data visually for its plausibility. Sometimes the measuring device fails causing NaN values or an instantaneous water-level change. Moreover it may be useful to compare timeseries by plotting them together (e.g . see the dumping effect of the aquifer for wells located further away from the shore line). In this tutorial we will load groundwater head timeseries data of three observation wells and plot them on a single canvas. It is shown how to make the plotting in two different ways (method 1 and 2). Method 1 is really quick and convenient, however lacks some features that are included in method 2.
 
+The relevant flowchart can be found here: *[/examples/tutorials/02_Plot_Timeseries.fc](https://github.com/cdd1969/pygwa/tree/master/examples/tutorials/02_Plot_Timeseries.fc)*
 ***
 
 ##### Step 1
