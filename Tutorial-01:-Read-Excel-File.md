@@ -8,7 +8,7 @@ The relevant flowchart can be found here: *[/examples/tutorials/01_Read_Excel_Fi
 
 
 ##### Step 1
-Create a new flowchart (Menu -> Flowchart -> New).
+Create a new flowchart (Menu -> New).
 
 <a href="https://cloud.githubusercontent.com/assets/14345411/18740641/0b90f17c-80ab-11e6-9389-a9d98c3567a6.png"><img src="https://cloud.githubusercontent.com/assets/14345411/18740641/0b90f17c-80ab-11e6-9389-a9d98c3567a6.png" width="30%" ></a>
 
