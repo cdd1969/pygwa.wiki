@@ -2,6 +2,8 @@
 
 One of the most convinient ways so store timeseries data is to use spreadsheets. This tutorial explains how to load information from an MS Excel/OpenOffice spreadsheet into **PyGWA** for further processing.
 
+The relevant flowchart can be found here: /examples/tutorials/01_Read_Excel_Files.fc
+
 ***
 
 
@@ -43,7 +45,7 @@ Select the node "Quick View.0" and click two buttons "View Table", "View Plot" l
 
 **NOTE:** you may select and copy data from the ***Quick View: Table View*** and then paste it into EXCEL or text-file! To do so, select cells and press Ctrl+C or open context menu by pressing right mouse button. Then you may paste your data by pressing Ctrl+V.
 
-<a href="https://cloud.githubusercontent.com/assets/14345411/12705890/28682206-c879-11e5-9631-4d6f6db24495.png"><img src="https://cloud.githubusercontent.com/assets/14345411/12705890/28682206-c879-11e5-9631-4d6f6db24495.png" width="30%" ></a>
+<a href="https://cloud.githubusercontent.com/assets/14345411/18741562/2f8a1c02-80b0-11e6-9a69-be881fb4572a.png"><img src="https://cloud.githubusercontent.com/assets/14345411/18741562/2f8a1c02-80b0-11e6-9a69-be881fb4572a.png" width="30%" ></a>
 
 
 [readXLShelp]: <https://github.com/cdd1969/pygwa/wiki/Node%3A-Read-XLS>
