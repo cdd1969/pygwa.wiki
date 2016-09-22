@@ -2,7 +2,7 @@
 
 One of the most convinient ways so store timeseries data is to use spreadsheets. This tutorial explains how to load information from an MS Excel/OpenOffice spreadsheet into **PyGWA** for further processing.
 
-The relevant flowchart can be found here: */examples/tutorials/01_Read_Excel_Files.fc*
+The relevant flowchart can be found here: *[/examples/tutorials/01_Read_Excel_Files.fc](https://github.com/cdd1969/pygwa/tree/master/examples/tutorials/01_Read_Excel_Files.fc)*
 
 ***
 
